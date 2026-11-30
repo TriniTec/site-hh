@@ -180,7 +180,7 @@ Textos propostos da página dos guias aprovados pelo Filipe em 15/10.
 
 | Onde | Antes | Depois | Pedido por |
 |---|---|---|---|
-| Link whatsapp.harmonizacaohumana.com.br/youtube-meditacao (descrição do vídeo da Meditação Guiada) | (link não existia) | Oi Filipe! Fiz a Meditação Guiada no YouTube e quero saber mais :) | Filipe pediu o link (28/11); texto proposto pelo site, no molde do /youtube-mensagem, aguardando o "pode" dele |
+| Link whatsapp.harmonizacaohumana.com.br/youtube-meditacao (descrição do vídeo da Meditação Guiada) | (link não existia) | Oi Filipe! Fiz a Meditação Guiada no YouTube e quero saber mais :) | Filipe pediu o link (28/11); texto proposto pelo site, no molde do /youtube-mensagem, aprovado por ele em 30/11 |
 
 ## Temas do Ep 07 (31/10)
 
