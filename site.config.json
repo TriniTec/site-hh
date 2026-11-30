@@ -12,6 +12,7 @@
     "textoInstagram": "Oi Filipe! Quero conhecer melhor a Harmonização Humana :)",
     "textoYoutube": "Oi Filipe! Gostaria de saber mais sobre a Harmonização Humana :)",
     "textoYoutubeMensagem": "Oi Filipe! Assisti a uma Mensagem no YouTube e quero receber uma para mim :)",
+    "textoYoutubeMeditacao": "Oi Filipe! Fiz a Meditação Guiada no YouTube e quero saber mais :)",
     "origens": {
       "site": {
         "texto": "textoGeral",
@@ -54,6 +55,12 @@
         "onde": "YouTube: descrição dos vídeos de mensagem espiritual e da playlist \"Mensagem Espiritual para Hoje\"",
         "para": "Pedido de Mensagem, de quem assistiu a uma Mensagem no YouTube",
         "sinal": "\"Assisti\""
+      },
+      "youtube-meditacao": {
+        "texto": "textoYoutubeMeditacao",
+        "onde": "YouTube: descrição do vídeo da Meditação Guiada de cada live (o vídeo só dela)",
+        "para": "Conversa de quem fez a Meditação Guiada no YouTube",
+        "sinal": "\"Meditação Guiada\""
       },
       "live": {
         "texto": "textoLive",

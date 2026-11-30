@@ -176,6 +176,12 @@ Textos propostos da página dos guias aprovados pelo Filipe em 15/10.
 |---|---|---|---|
 | Link whatsapp.harmonizacaohumana.com.br/youtube-mensagem (descrição dos vídeos de mensagem espiritual do YouTube) | (link não existia) | Oi Filipe! Assisti a uma Mensagem no YouTube e quero receber uma para mim :) | Filipe (texto vindo do Chat, aprovado por ele) |
 
+## Mensagem pronta do link da meditação (29/11)
+
+| Onde | Antes | Depois | Pedido por |
+|---|---|---|---|
+| Link whatsapp.harmonizacaohumana.com.br/youtube-meditacao (descrição do vídeo da Meditação Guiada) | (link não existia) | Oi Filipe! Fiz a Meditação Guiada no YouTube e quero saber mais :) | Filipe pediu o link (28/11); texto proposto pelo site, no molde do /youtube-mensagem, aguardando o "pode" dele |
+
 ## Temas do Ep 07 (31/10)
 
 | Episódio | Antes | Depois | Pedido por |
