@@ -66,7 +66,7 @@ export default function agendar({ cfg, L }) {
         <!-- 2. Horário (só leitura) -->
         <div class="agenda__etapa" data-etapa="horario" hidden>
           <h2 class="agenda__titulo">Escolha o dia e o horário</h2>
-          <p class="agenda__sub">Os horários estão no horário de Brasília.</p>
+          <p class="agenda__sub agenda__fuso">Todos os horários estão no <b>horário de Brasília</b>.</p>
           <div class="calendario" aria-live="polite">
             <div class="calendario__topo">
               <button type="button" class="calendario__seta" data-mes="-1" aria-label="Mês anterior">‹</button>
@@ -78,6 +78,7 @@ export default function agendar({ cfg, L }) {
           </div>
           <div class="horas" data-horas hidden>
             <p class="horas__dia" data-horas-dia></p>
+            <p class="horas__fuso">Horário de Brasília</p>
             <div class="horas__lista" data-horas-lista></div>
           </div>
           <p class="agenda__vazio" data-sem-horarios hidden>Os horários das próximas semanas já foram preenchidos. Fale comigo no WhatsApp que a gente encontra um horário.</p>

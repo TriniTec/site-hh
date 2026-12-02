@@ -97,11 +97,11 @@
   "agendamento": {
     "modo": "teste",
     "leitura": {
-      "valor": null,
+      "valor": 440,
       "duracaoMinutos": 60,
       "horarios": { "1": ["15:00", "17:00"], "2": ["15:00", "17:00"], "3": ["15:00"], "4": ["09:00"] }
     },
-    "mensagem": { "valor": null, "diasUteisParaEntrega": 2 },
+    "mensagem": { "valor": 70, "diasUteisParaEntrega": 2 },
     "antecedenciaHoras": 12,
     "semanas": 4,
     "seguraMinutos": 20

@@ -165,6 +165,8 @@
       b.type = 'button';
       b.className = 'hora';
       b.textContent = horaCurta(h);
+      var local = noSeuHorario(diaEscolhido, h);
+      if (local) { var sm = document.createElement('small'); sm.textContent = local + ' no seu fuso'; b.appendChild(sm); }
       b.addEventListener('click', function () {
         estado.slot = { dia: diaEscolhido, hora: h };
         evento('agendar-horario');
@@ -176,8 +178,17 @@
     if (window.matchMedia('(max-width: 759px)').matches) caixa.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
 
+  // Quem está em outro fuso (Manaus, Acre, Noronha, outro país) vê também a hora do próprio aparelho.
+  function noSeuHorario(ymd, hora) {
+    var t = instante(ymd, hora);
+    var local = new Intl.DateTimeFormat('pt-BR', { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(t);
+    var brasilia = new Intl.DateTimeFormat('pt-BR', { timeZone: FUSO, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(t);
+    return local === brasilia ? '' : horaCurta(local);
+  }
   function quandoTexto() {
-    return estado.slot ? dataLonga(estado.slot.dia) + ', às ' + horaCurta(estado.slot.hora) + ' (horário de Brasília)' : '';
+    if (!estado.slot) return '';
+    var local = noSeuHorario(estado.slot.dia, estado.slot.hora);
+    return dataLonga(estado.slot.dia) + ', às ' + horaCurta(estado.slot.hora) + ' (horário de Brasília)' + (local ? '. No seu fuso: ' + local : '');
   }
   function entregaYmd() {
     var d = hojeBrasilia(), n = cfg.mensagem.diasUteisParaEntrega;

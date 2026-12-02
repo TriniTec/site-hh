@@ -601,3 +601,7 @@ h1, h2, h3 { font-family: var(--t); font-weight: 700; margin: 0; text-wrap: bala
 .agenda__pronto .botao--claro:hover { background: var(--marfim); color: var(--indigo); }
 body:has(#agenda) .botao-fixo { display: none; } /* na página de agendar o botão fixo cobria os horários */
 @media (max-width: 599px) { .agenda__passos { gap: 8px 16px; font-size: .875rem; } .agenda__passos li:not([aria-current]) { font-size: 0; gap: 0; } .agenda__passos li:not([aria-current]) span { font-size: .8125rem; } }
+.agenda__fuso b { font-weight: 700; color: var(--laranja); }
+.horas__fuso { margin: -8px 0 12px; font-size: .9375rem; font-weight: 600; color: var(--laranja); }
+.hora { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.15; padding: 6px 16px; }
+.hora small { font-family: var(--c); font-weight: 600; font-size: .75rem; opacity: .8; }
