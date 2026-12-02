@@ -7,6 +7,7 @@ import inicio from '../paginas/inicio.mjs';
 import aJornada from '../paginas/a-jornada.mjs';
 import sobre from '../paginas/sobre.mjs';
 import guiasAoVivo from '../paginas/guias.mjs';
+import agendar from '../paginas/agendar.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(raiz, 'dist');
@@ -48,7 +49,7 @@ for (const d of depoimentos) {
   if (!d.imagem) console.log(`Aviso: miniatura do depoimento de ${d.nome} não baixada (sem acesso ao YouTube)`);
 }
 
-const todas = [inicio, aJornada, sobre, guiasAoVivo].map((p) => p({ cfg, L, depoimentos, lives, guias, episodios }));
+const todas = [inicio, aJornada, sobre, guiasAoVivo, agendar].map((p) => p({ cfg, L, depoimentos, lives, guias, episodios }));
 for (const p of todas) {
   await mkdir(path.dirname(path.join(dist, p.arquivo)), { recursive: true });
   let html = pagina({ cfg, L, aoVivo, ...p });
