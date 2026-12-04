@@ -241,4 +241,4 @@ Aparece sozinho quando a live agendada não cai na quinta às 19h (`liveDeSempre
 | Onde | Antes | Depois | Pedido por |
 |---|---|---|---|
 | /ao-vivo/guias, Ep 12, temas | (episódio novo) | Paz, Felicidade, Recomeço, Estagnação | Filipe (temas aprovados, via gerente do pós-live; "Paz" e "Felicidade" são temas novos) |
-| /ao-vivo/guias, Ep 12, resumo | Pelo código (automático). O resumo escrito espera o pode do Filipe. | (pendente) | Filipe |
+| /ao-vivo/guias, Ep 12, resumo | Pelo código (automático). | Mensagem espiritual para hoje: um ponto final que abre um novo começo. A felicidade não é um estado, é a natureza do ser, e está dentro de cada coração. Na leitura ao vivo, a Kelly sentia as pernas presas e o coração pesado por coisas muito antigas. Nos olhos veio a pergunta "O que você não quer ver, enxergar?", e a resposta foi mergulhar para a paz que existe dentro. No fim, uma meditação guiada, com foco no coração. | Filipe (04/12, "Pode ir", via gerente do pós-live) |
