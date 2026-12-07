@@ -170,9 +170,11 @@ async function miniatura(videoId) {
 // Resumo automático para a página dos guias. É só uma proteção: o resumo de verdade a sessão do site escreve
 // no campo "resumo" de data/episodios.json, que prevalece, lendo a descrição inteira (CLAUDE.md, "Resumo de cada live").
 // Lê o texto inteiro do episódio na descrição (tudo antes dos capítulos e do bloco fixo), não só o topo: numa live
-// com mensagem espiritual a descrição começa pela mensagem, e a leitura vem depois. Ficam de fora as linhas com
-// link e o rótulo de um link ("Guia:"), as frases com minuto do vídeo ("A mensagem começa em 06:33"), o aviso do
-// vídeo só da mensagem e o parágrafo do depoimento ("como foi", "fez sentido"), que fora do YouTube não fazem sentido.
+// com mensagem espiritual a descrição abre com uma dor, um problema ou a saída que a live mostra, a linha da mensagem
+// vem logo depois, e a leitura depois dela. Ficam de fora as linhas com link e o rótulo de um link ("Guia:"), o minuto
+// do vídeo (a frase que só diz o minuto, "A mensagem começa em 06:33", sai; numa frase que diz mais, como "uma meditação
+// guiada, que começa em 38:17", sai só o trecho do minuto), o aviso do vídeo só da mensagem e o parágrafo do depoimento
+// ("como foi", "fez sentido"), que fora do YouTube não fazem sentido.
 // Para caber (até 460 caracteres, frases inteiras, sem reticências) pega a primeira frase de cada parágrafo, depois a
 // segunda de cada um, e assim por diante, e devolve na ordem do texto: assim a mensagem e a leitura aparecem as duas.
 function frasesDe(paragrafo) {
@@ -189,6 +191,16 @@ function frasesDe(paragrafo) {
   return frases;
 }
 
+// Tira o trecho com o minuto do vídeo ("..., que começa em 38:17"). Se a frase só dizia o minuto (sobram até 3
+// palavras, como "A mensagem"), devolve vazio para ela sair do resumo.
+function semMinuto(frase) {
+  if (!/\b\d{1,2}:\d{2}\b/.test(frase)) return frase;
+  const resto = frase.replace(/[,;]?\s*(?:(?:que|e)\s+)?(?:começa|começando|inicia|a partir d[eo]s?|aos?|no minuto)?\s*(?:em\s+)?\b\d{1,2}:\d{2}(?::\d{2})?\b/g, '').replace(/[\s,;]+([.?!]["”]?)$/, '$1').trim();
+  const palavras = resto.replace(/[.?!"”]/g, '').split(/\s+/).filter(Boolean);
+  if (palavras.length <= 3 || /\b\d{1,2}:\d{2}\b/.test(resto)) return '';
+  return /[.?!]["”]?$/.test(resto) ? resto : `${resto}.`;
+}
+
 function resumoDaDescricao(texto = '') {
   const paragrafos = [];
   for (const linha of texto.split('\n')) {
@@ -198,7 +210,7 @@ function resumoDaDescricao(texto = '') {
   }
   const blocos = paragrafos
     .filter((p) => !/como (é que )?foi|fez (algum )?sentido|o que disso/i.test(p))
-    .map((p) => frasesDe(p).filter((f) => !/\b\d{1,2}:\d{2}\b/.test(f) && !/•|\.\.\.$|…$|vídeo só dela/i.test(f)))
+    .map((p) => frasesDe(p).map(semMinuto).filter((f) => f && !/•|\.\.\.$|…$|vídeo só dela/i.test(f)))
     .filter((b) => b.length);
   const escolhidas = new Set();
   let total = 0;
