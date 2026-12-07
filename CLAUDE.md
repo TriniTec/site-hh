@@ -71,9 +71,12 @@ todo dia e só aparece enquanto o `resumo` está vazio). Ele nasce na sessão do
 pós-live abre com "Ep NN no site: guia e temas.", depois que a ação trouxe o episódio com o guia:
 
 - **Ler a descrição do vídeo inteira**, não só as primeiras linhas, e escrever a versão do site em um parágrafo.
-  Numa live com mensagem espiritual, a descrição começa por uma linha da mensagem com o minuto em que ela começa
-  e por um parágrafo dela; a leitura vem depois. O resumo fala das duas. Porquê: o Filipe pediu (unificação do
-  Ep 10) que o resumo não se prenda ao topo, que numa live com mensagem é só a mensagem.
+  A descrição abre com uma dor, um problema ou a saída que a live mostra; numa live com mensagem espiritual, a
+  linha da mensagem, com o minuto em que ela começa, vem logo depois dessa abertura, seguida de um parágrafo dela
+  (com meditação, a abertura termina com a menção a ela e o minuto); a leitura vem depois. O resumo fala da
+  abertura, da mensagem e da leitura. Porquê: o Filipe pediu (unificação do Ep 10) que o resumo não se prenda ao
+  topo, e a forma do topo mudou na unificação do Ep 12 (`skill-pos-live/referencia/templates.md`, "Três linhas do
+  topo da descrição"), sem a linha da mensagem ser mais a primeira.
 - **Sem o minuto do vídeo** ("A mensagem começa em 10:02") e sem o que só faz sentido no YouTube (capítulos, o
   aviso do vídeo só da mensagem). Do tamanho dos outros resumos da página (até umas 460 letras), com as regras de
   linguagem abaixo e só o que a descrição diz, sem acrescentar.
