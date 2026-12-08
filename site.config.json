@@ -46,7 +46,7 @@
       },
       "youtube": {
         "texto": "textoYoutube",
-        "onde": "YouTube: bloco fixo da descrição de todo vídeo longo do canal, a live e o vídeo da mensagem (o vídeo da mensagem leva também o /youtube-mensagem, no convite)",
+        "onde": "YouTube: bloco fixo da descrição de todo vídeo longo do canal: a live e os vídeos da mensagem e da meditação (o vídeo da mensagem leva também o /youtube-mensagem, no convite)",
         "para": "Conversa geral, de quem veio pelo YouTube",
         "sinal": "\"Gostaria\""
       },
