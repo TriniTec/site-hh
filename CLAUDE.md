@@ -59,9 +59,9 @@ sempre em português, em linguagem simples, sem jargão técnico, uma coisa de c
 
 ## Regra de ouro dos textos
 
-**Texto que o Filipe já revisou não muda sem ele pedir.** Se surgir uma sugestão de mudança num texto
-já revisado, mostrar o antes e o depois e esperar a aprovação; só então implementar. Toda mudança de texto
-fica registrada em `docs/historico-de-textos.md` (data, onde, antes, depois, quem pediu).
+A regra de que texto já revisado pelo Filipe não muda sem ele pedir mora em
+`harmonizacao-humana/regras/escrita-hh.md` (a dona; aqui não há versão própria dela). Do site é o registro: toda
+mudança de texto fica em `docs/historico-de-textos.md` (data, onde, antes, depois, quem pediu).
 
 ## Resumo de cada live (página dos guias)
 
@@ -88,12 +88,11 @@ pós-live abre com "Ep NN no site: guia e temas.", depois que a ação trouxe o 
 
 - **Nunca "sou Filipe" / "eu sou o Filipe".** Sempre "meu nome é Filipe" (ex.: "Oi, meu nome é Filipe.").
 - Não começar frase com pronome oblíquo átono ("Me vejo", "Me conta", "Te"). Reescrever a frase.
-- Perguntar em vez de condicionar quando for convite ("Alguma delas é sua?" em vez de "Se uma delas é sua").
-- Sem travessão no meio de frase. Sem emoji no texto do site (nos depoimentos, as palavras das pessoas vão exatamente como estão).
-- Nenhuma promessa de resultado: ao falar do trabalho energético, manter "buscando" (buscando dissolver, transmutar…).
+- Sem travessão no meio de frase.
 - A Mensagem é descrita pelo que aparece, nunca como tratamento ou harmonização: "A Mensagem aponta. A sessão trabalha."
 - O aviso de saúde no rodapé não sai.
-- Falando direto com a pessoa, preferir o feminino ("sozinha") sem deixar o texto todo no feminino; forma sem gênero quando funcionar tão bem.
+- Convite é pergunta, o verbo "buscando", sem emoji no texto do site e a orientação sobre gênero: moram em
+  `harmonizacao-humana/regras/escrita-hh.md`, que é a dona (sem versão própria aqui).
 
 Publicação: o Netlify publica o branch `main` em harmonizacaohumana.com.br.
 A primeira versão fechou em 06/10/2026. Daqui em diante o trabalho vai só para o `main`
