@@ -110,3 +110,5 @@ rodar `node scripts/mapa-whatsapp.mjs` e publicar `docs/links-whatsapp.html` nes
 Artifact (action publish, com url). A tarefa só termina depois disso, e a resposta ao Filipe confirma que o mapa foi atualizado.
 
 Como mexer no site: ver README.md.
+Por que cada decisão foi tomada (SEO, velocidade, WhatsApp, cookies, lives, hospedagem, estatística): `docs/decisoes.md`.
+O que o site é e os limites dele: `00-documentacao/site/principal.md`, no iCloud da HH, e depois dele `projeto/identidade.md` e `projeto/principal.md`.

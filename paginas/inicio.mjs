@@ -1,5 +1,5 @@
 // Página Início · versão Solar.
-// Do documento 02 fica a frase do Hero e a ordem de fundo (reconhecer, desarmar, entender, confiar, agir).
+// Da documentação do projeto (briefing da versão 1) fica a frase do Hero e a ordem de fundo (reconhecer, desarmar, entender, confiar, agir).
 // O resto foi reescrito mais curto e mais visual, sem promessa de resultado.
 import { esc, botaoConversar, jsonldBase, breadcrumb, sol } from '../scripts/partes.mjs';
 

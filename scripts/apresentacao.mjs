@@ -1,4 +1,4 @@
-// Gera o HTML da apresentação em PDF (texto longo do documento 02, com as regras de linguagem e os
+// Gera o HTML da apresentação em PDF (texto longo do briefing da versão 1, com as regras de linguagem e os
 // textos já revisados do site). Saída: docs/apresentacao/apresentacao.html.
 // Para virar PDF: abrir no Chromium e imprimir em A4 (o site usa src/harmonizacao-humana-apresentacao.pdf).
 import { readFile, writeFile, mkdir } from 'node:fs/promises';

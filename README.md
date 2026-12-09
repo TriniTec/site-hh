@@ -2,7 +2,8 @@
 
 harmonizacaohumana.com.br · site estático, sem mensalidade, publicado no Netlify.
 
-Referências: documento 02 (briefing e textos, v1.10), documento 06 (identidade visual) e o
+Referências: a documentação da HH (`00-documentacao/site/principal.md` no iCloud, e depois dele
+`projeto/identidade.md` e `projeto/principal.md`), as decisões com o motivo em `docs/decisoes.md` e o
 [Design System](https://claude.ai/artifact/7YVsRVReoy3F5L5yWbi4gg).
 
 ## Onde mexer

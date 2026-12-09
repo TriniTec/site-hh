@@ -103,11 +103,11 @@ especificações todas passando, ou com a exceção escrita e o motivo; entrega 
 
 ## B3. Velocidade
 
-18. Lighthouse com 90 ou mais em Desempenho, Acessibilidade, Boas práticas e SEO, no celular e no computador. [sempre]
+18. Lighthouse com 95 ou mais em Desempenho, Acessibilidade, Boas práticas e SEO, no celular e no computador. [sempre]
 19. Parte principal da tela aparece em até 2,5 s no celular com rede lenta. [sempre]
 20. Estabilidade (o quanto a página pula) até 0,1. [sempre]
 21. Tempo sem responder ao toque até 0,2 s. [sempre]
-22. Página leve: até uns 300 KB na primeira carga. [sempre]
+22. Página leve: meta de 300 KB na primeira carga e limite de 500 KB; se não couber nos 300, não estragar o site para caber. Foto principal até 150 KB e fontes em WOFF2, só os pesos usados. [sempre]
 23. Imagens em formato leve, em mais de um tamanho, com largura e altura declaradas. [sempre]
 24. Imagens abaixo da primeira tela só carregam quando a pessoa chega perto. [sempre]
 25. As fontes não atrasam o texto: ele aparece mesmo antes de a fonte carregar. [sempre]
