@@ -2,7 +2,7 @@
 
 Gerado por scripts/build.mjs a partir de site.config.json. Não editar à mão: mude o arquivo de configuração.
 
-Regra: fora do site e no próprio site, use sempre estes endereços, nunca o link wa.me direto. Trocar o número em
+Regra: Nos materiais públicos vai sempre o nosso endereço (os desta tabela), que leva ao WhatsApp por dentro, pelo site.config.json. A única exceção é o perfil da empresa no Google Maps, que recusa o nosso endereço e leva o link direto (a linha do /maps). Trocar o número em
 site.config.json atualiza todos de uma vez. Cada acesso é contado no Umami como evento "whatsapp-<origem>".
 A mensagem não diz de onde a pessoa veio; o sinal é uma palavra-chave discreta que só o Filipe conhece.
 Página com esta tabela (privada, do Filipe): https://claude.ai/artifact/LT4bHRpJ5iJhwrQgn2p1SM

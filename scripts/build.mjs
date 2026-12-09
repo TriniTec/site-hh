@@ -144,7 +144,7 @@ if (cfg.whatsappSubdominio) {
   await writeFile(path.join(raiz, 'docs/links-whatsapp.md'),
     `# Links públicos de WhatsApp\n\n` +
     `Gerado por scripts/build.mjs a partir de site.config.json. Não editar à mão: mude o arquivo de configuração.\n\n` +
-    `Regra: fora do site e no próprio site, use sempre estes endereços, nunca o link wa.me direto. Trocar o número em\n` +
+    `Regra: ${cfg.regraLinksWhatsapp.replace('{onde}', 'tabela')} Trocar o número em\n` +
     `site.config.json atualiza todos de uma vez. Cada acesso é contado no Umami como evento "whatsapp-<origem>".\n` +
     `A mensagem não diz de onde a pessoa veio; o sinal é uma palavra-chave discreta que só o Filipe conhece.\n` +
     `Página com esta tabela (privada, do Filipe): https://claude.ai/artifact/LT4bHRpJ5iJhwrQgn2p1SM\n\n` +

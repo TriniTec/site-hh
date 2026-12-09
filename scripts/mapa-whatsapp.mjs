@@ -69,7 +69,7 @@ q { quotes: "\\201C" "\\201D"; font-style: italic; }
     <h1>Links de WhatsApp <span>da Harmonização Humana</span></h1>
     <p>Todo contato pelo WhatsApp passa por um endereço da Harmonização Humana. Cada link abre o WhatsApp do Filipe com uma mensagem pronta, diferente para cada origem. O número fica guardado num lugar só, no site: se ele mudar, todos os links abaixo continuam funcionando, sem trocar nada nas plataformas.</p>
   </header>
-  <div class="regra"><b>Regra</b><p>Nos materiais públicos vai sempre o nosso endereço (os desta página), que leva ao WhatsApp por dentro, pelo site.config.json. A única exceção é o perfil da empresa no Google Maps, que recusa o nosso endereço e leva o link direto (a linha do /maps).</p></div>
+  <div class="regra"><b>Regra</b><p>${esc(cfg.regraLinksWhatsapp.replace('{onde}', 'página'))}</p></div>
   <section aria-labelledby="t-links" style="display:grid;gap:12px">
     <h2 id="t-links">Os links</h2>
     <div class="tabela"><table>

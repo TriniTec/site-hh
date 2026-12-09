@@ -48,7 +48,7 @@ Cliques contados no Umami: `guia-abrir` e `guia-video`, com a data da leitura. O
 ## WhatsApp por origem
 
 Todo link de WhatsApp, no site e fora dele, é `whatsapp.harmonizacaohumana.com.br/<origem>`, nunca o wa.me
-direto. O mapa completo (link, onde usar, para que serve, mensagem pronta e o sinal de cada origem) está em
+direto (única exceção: o perfil da empresa no Google Maps, que recusa o nosso endereço e leva o link direto; a regra está em `regraLinksWhatsapp`, no `site.config.json`). O mapa completo (link, onde usar, para que serve, mensagem pronta e o sinal de cada origem) está em
 `docs/links-whatsapp.md`, gerado no build a partir de `site.config.json`. A mesma tabela, como página, é o artifact
 https://claude.ai/artifact/LT4bHRpJ5iJhwrQgn2p1SM (privado, fixado na barra lateral do Filipe no claude.ai): ao mudar
 links ou mensagens, rodar `node scripts/mapa-whatsapp.mjs` e republicar `docs/links-whatsapp.html` nesse link. Trocar o número ali atualiza todos os links de uma vez.

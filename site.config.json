@@ -93,5 +93,6 @@
   "mensagemPrazo": "Entrega em geral em um ou dois dias úteis.",
   "playlistDepoimentos": "PLC8ZTQBtxNkk",
   "apresentacaoPdf": "",
-  "whatsappSubdominio": "whatsapp.harmonizacaohumana.com.br"
+  "whatsappSubdominio": "whatsapp.harmonizacaohumana.com.br",
+  "regraLinksWhatsapp": "Nos materiais públicos vai sempre o nosso endereço (os desta {onde}), que leva ao WhatsApp por dentro, pelo site.config.json. A única exceção é o perfil da empresa no Google Maps, que recusa o nosso endereço e leva o link direto (a linha do /maps)."
 }
