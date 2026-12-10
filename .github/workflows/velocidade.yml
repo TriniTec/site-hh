@@ -19,7 +19,7 @@ jobs:
       - name: Lighthouse
         run: |
           mkdir -p /tmp/lh
-          for pagina in "" a-jornada sobre; do
+          for pagina in "" relaxamento orientacao transformacao sobre; do
             nome=${pagina:-inicio}
             for aparelho in celular computador; do
               extra=""

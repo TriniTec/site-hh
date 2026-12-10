@@ -4,7 +4,9 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { pagina, links, whatsappOrigens } from './partes.mjs';
 import inicio from '../paginas/inicio.mjs';
-import aJornada from '../paginas/a-jornada.mjs';
+import relaxamento from '../paginas/relaxamento.mjs';
+import orientacao from '../paginas/orientacao.mjs';
+import transformacao from '../paginas/transformacao.mjs';
 import sobre from '../paginas/sobre.mjs';
 import guiasAoVivo from '../paginas/guias.mjs';
 
@@ -48,7 +50,7 @@ for (const d of depoimentos) {
   if (!d.imagem) console.log(`Aviso: miniatura do depoimento de ${d.nome} não baixada (sem acesso ao YouTube)`);
 }
 
-const todas = [inicio, aJornada, sobre, guiasAoVivo].map((p) => p({ cfg, L, depoimentos, lives, guias, episodios }));
+const todas = [inicio, relaxamento, orientacao, transformacao, sobre, guiasAoVivo].map((p) => p({ cfg, L, depoimentos, lives, guias, episodios, aoVivo }));
 for (const p of todas) {
   await mkdir(path.dirname(path.join(dist, p.arquivo)), { recursive: true });
   let html = pagina({ cfg, L, aoVivo, ...p });
@@ -85,14 +87,16 @@ Sitemap: ${cfg.dominio}/sitemap.xml
 
 await writeFile(path.join(dist, 'llms.txt'), `# Harmonização Humana
 
-> Uma experiência de leitura e transformação, conduzida por Filipe Morgado, para revelar o que precisa ser visto e trabalhar o que precisa mudar. Atendimento online, no Brasil. A leitura acontece sem informações prévias: a pessoa não precisa contar sua história nem chegar com uma pergunta.
+> Meditação, mensagens espirituais e leitura energética, com Filipe Morgado, em três caminhos: Relaxamento, Orientação e Transformação. Atendimento online, no Brasil. A leitura acontece sem informações prévias: a pessoa não precisa contar sua história nem chegar com uma pergunta.
 
 Este trabalho não substitui o acompanhamento de médicos, psicólogos, psiquiatras e de outros profissionais de saúde. Não são feitas promessas de cura ou garantia de resultados.
 
 ## Páginas
 
-- [Início](${cfg.dominio}/): o que é a leitura, como acontece (percepção, consciência, orientação, transformação), leituras ao vivo e depoimentos.
-- [A Jornada](${cfg.dominio}/a-jornada): os três formatos (Mensagem em áudio, sessão individual por videochamada, Jornada de dez sessões) e como começar.
+- [Início](${cfg.dominio}/): os três caminhos (Relaxamento, Orientação e Transformação), as leituras ao vivo com os guias e os depoimentos.
+- [Relaxamento](${cfg.dominio}/relaxamento): para se sentir melhor e voltar para si. Meditação Guiada (gratuita, no YouTube), Momento de Silêncio e Eleva Ambiente.
+- [Orientação](${cfg.dominio}/orientacao): para entender o que está acontecendo e para onde ir. Mensagem Espiritual em áudio, com ou sem tema, e Acompanhamento Espiritual.
+- [Transformação](${cfg.dominio}/transformacao): para mudar o que prende. Como a leitura acontece (percepção, consciência, orientação, transformação), Ativação Energética, Leitura Energética e a Jornada de Harmonização Humana de dez sessões.
 - [Sobre](${cfg.dominio}/sobre): quem é Filipe Morgado.
 
 ## Canais
@@ -117,6 +121,17 @@ for (const d of depoimentos) {
 }
 if (!lives.length) avisos.push('Lives: data/lives.json vazio (a tarefa diária no GitHub preenche)');
 if (!cfg.umamiWebsiteId) avisos.push('Umami: umamiWebsiteId vazio em site.config.json (estatística desligada)');
+// Cada origem de WhatsApp precisa estar também na lista de caminhos da função do Netlify; sem isso, o link novo cai
+// na mensagem geral do site sem ninguém perceber.
+{
+  const funcao = await readFile(path.join(raiz, 'netlify/edge-functions/whatsapp/whatsapp.js'), 'utf8');
+  for (const origem of Object.keys(cfg.whatsapp.origens || {})) {
+    if (!funcao.includes(`'/${origem}'`)) avisos.push(`WhatsApp: a origem "${origem}" falta em config.path de netlify/edge-functions/whatsapp/whatsapp.js`);
+  }
+}
+for (const [nome, id] of Object.entries(cfg.playlists || {})) {
+  if (!id) avisos.push(`Playlist "${nome}": ainda sem endereço em site.config.json (playlists); a página mostra o lugar reservado`);
+}
 
 console.log(`Site montado em dist/ (${paginas.length} páginas).`);
 if (avisos.length) console.log('Pendências:\n- ' + avisos.join('\n- '));

@@ -5,7 +5,7 @@
 [build.environment]
   NODE_VERSION = "22"
 
-# Endereços limpos: /a-jornada e /sobre (o Netlify serve a-jornada.html nesses caminhos).
+# Endereços limpos: /relaxamento, /orientacao, /transformacao e /sobre (o Netlify serve o .html nesses caminhos).
 # leituraenergetica.com.br redireciona (301) para o domínio principal, mantendo o caminho.
 # Funciona quando o domínio estiver adicionado no Netlify como alias do site.
 [[redirects]]
@@ -17,6 +17,21 @@
 [[redirects]]
   from = "https://www.leituraenergetica.com.br/*"
   to = "https://harmonizacaohumana.com.br/:splat"
+  status = 301
+  force = true
+
+# A página "A Jornada" da versão 1 se dividiu na 2.0: a Mensagem foi para a Orientação, a sessão e a Jornada para a
+# Transformação. O endereço antigo leva para a Transformação, para nenhum link já compartilhado quebrar
+# (00-documentacao/site/principal.md). O link antigo /a-jornada#mensagem o site.js leva para /orientacao#mensagem.
+[[redirects]]
+  from = "/a-jornada"
+  to = "/transformacao"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/a-jornada.html"
+  to = "/transformacao"
   status = 301
   force = true
 

@@ -37,4 +37,4 @@ export default async (request, context) => {
 };
 
 // Ao criar uma origem nova em site.config.json, acrescente o caminho aqui também.
-export const config = { path: ['/site', '/site/', '/sessao', '/sessao/', '/jornada', '/jornada/', '/mensagem', '/mensagem/', '/instagram', '/instagram/', '/youtube', '/youtube/', '/youtube-mensagem', '/youtube-mensagem/', '/youtube-meditacao', '/youtube-meditacao/', '/live', '/live/', '/guias', '/guias/', '/maps', '/maps/'] };
+export const config = { path: ['/site', '/site/', '/sessao', '/sessao/', '/jornada', '/jornada/', '/mensagem', '/mensagem/', '/leitura', '/leitura/', '/ativacao', '/ativacao/', '/ativacao-7-dias', '/ativacao-7-dias/', '/presencial', '/presencial/', '/mensagem-tema', '/mensagem-tema/', '/acompanhamento', '/acompanhamento/', '/momento-de-silencio', '/momento-de-silencio/', '/eleva-ambiente', '/eleva-ambiente/', '/instagram', '/instagram/', '/youtube', '/youtube/', '/youtube-mensagem', '/youtube-mensagem/', '/youtube-meditacao', '/youtube-meditacao/', '/live', '/live/', '/guias', '/guias/', '/maps', '/maps/'] };

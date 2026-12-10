@@ -130,16 +130,12 @@ h1, h2, h3 { font-family: var(--t); font-weight: 700; margin: 0; text-wrap: bala
 .topo__marca { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-family: var(--t); font-weight: 700; font-size: 1.0625rem; color: var(--indigo); }
 .topo__marca img { width: 40px; height: 40px; transition: transform 1.2s var(--mola); }
 .topo__marca:hover img { transform: rotate(45deg); }
-.topo__menu { display: flex; gap: 28px; list-style: none; margin: 0 0 0 auto; padding: 0; }
+.topo__menu { display: flex; gap: 24px; list-style: none; margin: 0; padding: 0; }
 .topo__menu a { font-family: var(--t); font-weight: 500; font-size: 1rem; text-decoration: none; padding: 6px 0; background: linear-gradient(var(--laranja), var(--laranja)) 0 100% / 0 2px no-repeat; transition: background-size .3s var(--mola); }
 .topo__menu a:hover, .topo__menu a[aria-current="page"] { background-size: 100% 2px; }
 .topo .botao { min-height: 46px; padding: 0 22px; font-size: 1rem; }
 @media (max-width: 899px) {
   .topo__dentro { min-height: 64px; gap: 12px; }
-  .topo__marca span { display: none; }
-  .topo__menu { gap: 18px; }
-  .topo__menu a { font-size: .9375rem; }
-  .topo .botao { display: none; }
 }
 .topo__redes { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; }
 .topo__redes a { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; color: var(--indigo); transition: background .2s, color .2s; }
@@ -147,7 +143,7 @@ h1, h2, h3 { font-family: var(--t); font-weight: 700; margin: 0; text-wrap: bala
 .topo__redes .rede { width: 22px; height: 22px; }
 @media (max-width: 899px) { .topo__redes { gap: 0; margin-left: -4px; } .topo__redes a { width: 32px; height: 40px; } .topo__redes .rede { width: 20px; height: 20px; } }
 @media (max-width: 339px) { .topo__redes { display: none; } }
-@media (max-width: 360px) { .topo__marca img { width: 34px; height: 34px; } .topo__menu { gap: 14px; } }
+@media (max-width: 360px) { .topo__marca img { width: 34px; height: 34px; } }
 
 /* Sol: o símbolo da marca em movimento lento */
 .sol { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
@@ -509,3 +505,106 @@ h1, h2, h3 { font-family: var(--t); font-weight: 700; margin: 0; text-wrap: bala
 .botao--guia:hover { transform: translateY(-2px); }
 .guias-vazio { margin: 24px 0 0; font-family: var(--t); font-weight: 500; font-size: 1.125rem; }
 .guias-topo .dentro { position: relative; z-index: 1; }
+
+/* ===== Versão 2.0: uma página por escopo ===== */
+
+/* Topo com cinco páginas. A partir de 1000px o menu fica na linha; abaixo, abre pelo botão "Menu" (site.js).
+   Sem JavaScript, o botão fica escondido e o menu aparece numa linha abaixo da marca. */
+.topo__nav { margin-left: auto; }
+.topo__nav-botao { display: none; margin: 0; }
+.topo__abrir { display: none; align-items: center; gap: 10px; min-height: 44px; padding: 0 16px; border: 1.5px solid var(--indigo); border-radius: 999px; background: transparent; color: var(--indigo); font-family: var(--t); font-weight: 700; font-size: 1rem; cursor: pointer; }
+.topo__tracos { display: grid; gap: 4px; width: 18px; }
+.topo__tracos i { display: block; height: 2px; border-radius: 2px; background: currentColor; transition: transform .3s var(--mola), opacity .2s; }
+.menu-aberto .topo__tracos i:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.menu-aberto .topo__tracos i:nth-child(2) { opacity: 0; }
+.menu-aberto .topo__tracos i:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+@media (max-width: 1239px) { .topo__marca span { display: none; } }
+@media (max-width: 999px) {
+  .topo__dentro { flex-wrap: wrap; }
+  .topo__redes { margin-left: auto; }
+  .js .topo__abrir:not([hidden]) { display: inline-flex; }
+  /* Sem JavaScript: o menu numa linha própria, que rola de lado se não couber */
+  .topo__nav { order: 9; flex-basis: 100%; margin: 0 calc(var(--lado) * -1); padding: 0 var(--lado) 12px; overflow-x: auto; }
+  .topo__menu { gap: 20px; }
+  .topo__menu a { white-space: nowrap; font-size: .9375rem; }
+  /* Com JavaScript: o menu é um painel que abre embaixo do topo */
+  .js .topo__nav { display: none; position: absolute; left: 0; right: 0; top: 100%; margin: 0; padding: 8px var(--lado) 28px; background: var(--marfim); box-shadow: 0 24px 40px -24px rgba(8, 43, 97, .45); overflow: visible; }
+  .js .menu-aberto .topo__nav { display: block; }
+  .js .topo__menu { flex-direction: column; gap: 0; }
+  .js .topo__menu a { display: block; padding: 14px 0; font-family: var(--t); font-weight: 700; font-size: 1.25rem; border-bottom: 1px solid rgba(8, 43, 97, .1); background: none; }
+  .js .topo__menu a[aria-current="page"] { color: var(--laranja); }
+  .js .topo__nav-botao { display: block; margin-top: 24px; }
+  .js .topo__nav-botao .botao { width: 100%; }
+}
+@media (max-width: 639px) { .topo__botao { display: none; } }
+@media (max-width: 899px) and (min-width: 640px) { .topo .topo__botao { display: inline-flex; } }
+
+/* O ícone de cada escopo, no olho das páginas e nas portas */
+.escopo__icone { width: 26px; height: 26px; flex: none; fill: none; stroke: var(--laranja); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.olho .escopo__icone { margin-right: -2px; }
+.olho:has(.escopo__icone)::before { display: none; }
+[data-tema="indigo"] .escopo__icone { stroke: var(--brilho); }
+
+/* Página inicial: as três portas */
+.portas { display: grid; gap: 20px; margin-top: 56px; }
+@media (min-width: 900px) { .portas { grid-template-columns: repeat(3, 1fr); } }
+.porta { display: flex; flex-direction: column; gap: 16px; padding: 36px 32px 32px; border-radius: var(--raio); background: var(--branco); box-shadow: var(--sombra); text-decoration: none; transition: transform .4s var(--mola), box-shadow .4s var(--mola); border-top: 6px solid var(--brilho); }
+.porta--orientacao { border-top-color: var(--laranja); }
+.porta--transformacao { border-top-color: var(--indigo); }
+.porta:hover { transform: translateY(-6px); box-shadow: 0 2px 4px rgba(8,43,97,.06), 0 28px 50px -16px rgba(8,43,97,.28); }
+.porta__frase { font-family: var(--t); font-weight: 700; font-size: clamp(1.375rem, 2vw, 1.625rem); line-height: 1.25; letter-spacing: -0.01em; }
+.porta__frase::before { content: "\201C"; display: block; font-size: 2.75rem; line-height: .6; color: var(--laranja); margin-bottom: 10px; }
+.porta__para { font-size: 1.0625rem; line-height: 1.5; }
+.porta__nome { margin-top: auto; padding-top: 8px; display: inline-flex; align-items: center; gap: 10px; font-family: var(--t); font-weight: 700; font-size: 1.125rem; color: var(--indigo); }
+.porta__nome > span { color: var(--laranja); transition: transform .3s var(--mola); }
+.porta:hover .porta__nome > span { transform: translateX(4px); }
+.portas__fecho { margin-top: 48px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 20px; font-family: var(--t); font-weight: 700; font-size: clamp(1.125rem, 1.8vw, 1.375rem); }
+.botao--pequeno { min-height: 50px; padding: 0 24px; font-size: 1rem; }
+
+/* Páginas de escopo */
+.entrada--escopo .dentro { position: relative; z-index: 1; }
+.entrada--escopo h1 { max-width: 15ch; }
+.entrada--escopo .acoes { margin-top: 36px; }
+.espelho__lead { max-width: 34em; margin-top: 28px; }
+.caminhos__lead { max-width: 34em; margin-top: 24px; }
+.caminhos__nota { margin-top: 32px; font-weight: 600; }
+.formato h3 { line-height: 1.1; }
+.formato__lista { margin: 4px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.formato__lista li { position: relative; padding-left: 26px; }
+.formato__lista li::before { content: ""; position: absolute; left: 0; top: .55em; width: 12px; height: 12px; border-radius: 50%; background: var(--brilho); box-shadow: 0 0 0 4px rgba(254, 205, 65, .25); }
+.formato__mais { padding: 16px 18px; border-radius: 14px; background: var(--areia); font-size: 1rem; line-height: 1.5; }
+.formato__mais a { font-weight: 700; white-space: nowrap; }
+.formato--destaque .seta--clara { border-bottom-color: var(--brilho); }
+.ligacao .lead + .lead { margin-top: 16px; }
+.ligacao__ir { margin-top: 32px; }
+.ligacao h2 { color: var(--indigo); }
+.presencial { padding: clamp(64px, 8vw, 104px) 0; }
+.jornada__curtas { margin-top: 24px; font-weight: 600; }
+.linha-tempo--tres { margin-top: 28px; }
+@media (min-width: 900px) { .linha-tempo--tres { grid-template-columns: repeat(3, 1fr); } }
+
+/* A próxima live e a playlist da página */
+.live-proxima__quando { display: block; font-family: var(--t); font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.2; color: var(--brilho); margin-bottom: 10px; }
+.ao-vivo__acoes { margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; }
+.playlist { margin-top: clamp(56px, 7vw, 88px); display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 20px 28px; padding: 28px 32px; border-radius: var(--raio); background: var(--marfim); color: var(--indigo); text-decoration: none; box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .5); transition: transform .4s var(--mola); }
+.playlist:hover { transform: translateY(-4px); }
+.playlist__capa { display: grid; place-items: center; width: 88px; aspect-ratio: 1; border-radius: 20px; background: var(--indigo); }
+.playlist__capa .yt { width: 44px; height: 32px; }
+.playlist__texto { display: grid; gap: 4px; }
+.playlist__olho { font-family: var(--t); font-weight: 700; font-size: .8125rem; letter-spacing: .14em; text-transform: uppercase; color: var(--laranja); }
+.playlist__texto b { font-family: var(--t); font-size: clamp(1.5rem, 2.4vw, 2rem); line-height: 1.15; }
+.playlist__ir { grid-column: 1 / -1; justify-self: start; font-family: var(--t); font-weight: 700; border-bottom: 2px solid var(--laranja); padding-bottom: 4px; }
+@media (min-width: 760px) { .playlist { grid-template-columns: auto 1fr auto; } .playlist__ir { grid-column: auto; } }
+.imagem-reservada--playlist { aspect-ratio: auto; min-height: 160px; margin-top: clamp(56px, 7vw, 88px); border-color: rgba(255, 247, 231, .45); background: repeating-linear-gradient(135deg, rgba(255,247,231,.06) 0 12px, transparent 12px 24px); }
+.imagem-reservada--playlist span { color: var(--marfim); }
+
+/* Transformação: a foto da abertura é horizontal; no círculo, o rosto fica no centro */
+.retrato--sorrindo .retrato__foto img { object-position: 67% 30%; }
+
+/* Rodapé: as páginas e os produtos de cada escopo */
+.rodape__topo { grid-template-columns: none; }
+@media (min-width: 900px) { .rodape__topo { grid-template-columns: 1.4fr 1fr; } }
+.rodape__mapa { display: grid; gap: 32px 24px; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 40px 0; border-bottom: 1px solid rgba(214, 163, 50, .35); }
+@media (min-width: 900px) { .rodape__mapa { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.rodape__mapa h2 a { text-decoration: none; color: inherit; }
+.entrada h1 em { font-style: normal; }

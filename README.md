@@ -10,14 +10,16 @@ Referências: a documentação da HH (`00-documentacao/site/principal.md` no iCl
 
 | Quero mudar… | Arquivo |
 | --- | --- |
-| Número ou textos do WhatsApp (geral, Mensagem, sessão, Jornada, Instagram, YouTube) | `site.config.json` → `whatsapp` |
+| Número ou textos do WhatsApp (geral, cada produto, Instagram, YouTube) | `site.config.json` → `whatsapp` |
 | Links de WhatsApp (`whatsapp.harmonizacaohumana.com.br/<origem>`) e onde usar cada um | `site.config.json` → `whatsapp.origens` (mapa em `docs/links-whatsapp.md`) |
 | Prazo da Mensagem | `site.config.json` → `mensagemPrazo` |
 | Link da apresentação em PDF (vazio = escondido) | `site.config.json` → `apresentacaoPdf` |
 | Estatística (Umami, sem cookies) | `site.config.json` → `umamiWebsiteId` |
 | Depoimentos | `data/depoimentos.json` (imagens em `src/img/depoimentos/`) |
 | Link do guia de uma live | sozinho: o link do PDF na descrição do vídeo (linha com "guia"). Para forçar: `data/guias.json` |
-| Textos das páginas | `paginas/inicio.mjs`, `paginas/a-jornada.mjs`, `paginas/sobre.mjs` |
+| Textos das páginas | `paginas/inicio.mjs`, `paginas/relaxamento.mjs`, `paginas/orientacao.mjs`, `paginas/transformacao.mjs`, `paginas/sobre.mjs` |
+| Blocos das páginas de escopo (dor, cartões dos produtos, próxima live e playlist, ligação) | `scripts/blocos.mjs` |
+| Playlists de cada página (Meditação Guiada, Mensagem Espiritual para Hoje, leituras; vazio = lugar reservado) | `site.config.json` → `playlists` |
 | Cores, tamanhos, espaços | `src/css/site.css` |
 
 As três últimas lives (`data/lives.json`) se atualizam sozinhas: o GitHub roda
@@ -55,7 +57,7 @@ https://claude.ai/artifact/LT4bHRpJ5iJhwrQgn2p1SM (privado, fixado na barra late
 links ou mensagens, rodar `node scripts/mapa-whatsapp.mjs` e republicar `docs/links-whatsapp.html` nesse link. Trocar o número ali atualiza todos os links de uma vez.
 A função fica em `netlify/edge-functions/whatsapp/`: redireciona (302) e conta cada acesso no Umami como
 evento `whatsapp-<origem>`, sem cookie. Nova origem: acrescente em `whatsapp.origens` e o caminho em
-`config.path` da função. Para testar: GitHub → Actions → "Conferir links do WhatsApp".
+`config.path` da função (o build avisa se faltar). Para testar: GitHub → Actions → "Conferir links do WhatsApp".
 
 ## Rodar no computador
 
@@ -70,8 +72,9 @@ Precisa só do Node 22. Não há dependências para instalar.
 
 ```
 site.config.json        valores únicos (WhatsApp, links, botão, Umami)
-paginas/                as três páginas (texto em HTML)
+paginas/                as páginas (texto em HTML): início, uma por escopo, sobre e os guias
 scripts/partes.mjs      topo, rodapé, <head>, dados estruturados
+scripts/blocos.mjs      blocos das páginas de escopo e das portas da página inicial
 scripts/build.mjs       monta dist/ + sitemap.xml, robots.txt, llms.txt, 404
 scripts/atualizar-lives.mjs   tarefa diária das lives
 data/                   depoimentos, lives, guias
@@ -99,7 +102,7 @@ vídeo em vez da capa escolhida; por isso a capa própria é o caminho certo). O
 Em revisão pelo Filipe, ainda fora do ar. Arquivo atual: `docs/apresentacao/harmonizacao-humana-apresentacao.pdf`.
 Para refazer: `node scripts/apresentacao.mjs` gera `docs/apresentacao/apresentacao.html`; abra no Chrome,
 Imprimir → Salvar como PDF, A4, sem margens, com gráficos de fundo.
-Lugar reservado: página A Jornada, bloco "Ainda em dúvida?", embaixo do botão. Para publicar, copie o PDF para
+O lugar reservado era o bloco "Ainda em dúvida?" da página A Jornada, que saiu na versão 2.0: quando o PDF for publicado, escolher o lugar dele nas páginas de escopo. Para publicar, copie o PDF para
 `src/` e preencha `apresentacaoPdf` em `site.config.json` (ex.: `/harmonizacao-humana-apresentacao.pdf`).
 
 ## Textos

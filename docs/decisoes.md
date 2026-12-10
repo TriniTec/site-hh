@@ -10,9 +10,13 @@ Recomendação do próprio Google (Search Central, verificado em 24/09): título
 
 | Página | Título |
 |---|---|
-| Início | `Leitura energética e transformação \| Harmonização Humana` |
-| A Jornada | `Leitura energética: formatos e como começar \| Harmonização Humana` |
+| Início | `Leitura energética, mensagem espiritual e meditação \| Harmonização Humana` |
+| Relaxamento | `Meditação guiada e relaxamento \| Harmonização Humana` |
+| Orientação | `Mensagem espiritual e orientação \| Harmonização Humana` |
+| Transformação | `Leitura energética e transformação \| Harmonização Humana` |
 | Sobre | `Filipe Morgado \| Harmonização Humana` |
+
+Na versão 2.0 cada página de escopo leva no título o nome do produto que as pessoas já buscam (meditação guiada, mensagem espiritual, leitura energética), os mesmos nomes das playlists e dos títulos das lives; a página inicial junta os três.
 
 O Sobre leva o nome do Filipe porque é ali que deve cair quem busca "Filipe Morgado" depois de ver uma live.
 
@@ -20,11 +24,13 @@ O Sobre leva o nome do Filipe porque é ali que deve cair quem busca "Filipe Mor
 
 | Página | Descrição |
 |---|---|
-| Início | `Você sabe que quer mudar, mas sozinha ainda não conseguiu. Leitura energética e transformação, sem precisar contar sua história.` |
-| A Jornada | `Leitura energética em três formatos: Mensagem em áudio, sessão individual por videochamada e Jornada de dez sessões. Como funciona e como começar.` |
+| Início | `Entender de onde vem o que você está vivendo e qual caminho seguir. Meditação, mensagens espirituais e leitura energética, com Filipe Morgado.` |
+| Relaxamento | `Sem energia pra nada e a cabeça não desliga? Meditação guiada gratuita, o Momento de Silêncio e o Eleva Ambiente, com Filipe Morgado.` |
+| Orientação | `Não sabe qual caminho seguir? Mensagem Espiritual em áudio, com ou sem tema, e o Acompanhamento Espiritual, com Filipe Morgado.` |
+| Transformação | `Você sabe que quer mudar, mas sozinha ainda não conseguiu. Ativação Energética, Leitura Energética e a Jornada de Harmonização Humana, sem precisar contar sua história.` |
 | Sobre | `Quem é Filipe Morgado e como engenharia, fotografia e espiritualidade se encontram num trabalho de leitura e transformação.` |
 
-A descrição da Jornada não fala de valor, para não precisar mudar se os valores saírem do site.
+Nenhuma descrição fala de valor, para não precisar mudar se os valores entrarem no site.
 
 ## SEO de cada página e buscas por IA
 
@@ -33,11 +39,11 @@ A base é a pesquisa feita para a skill de sites de posicionamento da Trini, no 
 **Em cada página**
 
 - `<html lang="pt-BR">`, com título e descrição próprios (tabela acima).
-- **Um único H1 por página**: na página Início, a frase do Hero; na Jornada, "Uma jornada para aprofundar a transformação"; no Sobre, "Um Humano do Silêncio, aquele que restaura a Harmonia.". Depois, H2 e H3 em ordem.
+- **Um único H1 por página**: na página Início, o gancho; em cada página de escopo, a dor daquele escopo (na Transformação, a frase do Hero da versão 1); no Sobre, "Um Humano do Silêncio, aquele que restaura a Harmonia.". Depois, H2 e H3 em ordem.
 - Texto de verdade em HTML, nunca dentro de imagem. Texto alternativo em todas as imagens.
-- Endereços limpos: `/`, `/a-jornada`, `/sobre`.
+- Endereços limpos: `/`, `/relaxamento`, `/orientacao`, `/transformacao`, `/sobre`. O `/a-jornada` da versão 1 redireciona (301) para `/transformacao`, para nenhum link já compartilhado quebrar, e o `/a-jornada#mensagem` vai para `/orientacao#mensagem` (o `site.js`).
 - `canonical` em cada página, `sitemap.xml` e `robots.txt`.
-- Links internos entre as três páginas.
+- Links internos entre as páginas: o menu, as portas da página inicial, a ligação de cada escopo com o seguinte e, no rodapé, os produtos de cada escopo.
 
 ## Robôs e IAs, `llms.txt`
 
@@ -48,7 +54,7 @@ A base é a pesquisa feita para a skill de sites de posicionamento da Trini, no 
 **Dados estruturados (JSON-LD)**, só com o que aparece no texto visível:
 
 - `Person`: Filipe Morgado, com foto, endereço do site e `sameAs` para o YouTube e o Instagram.
-- `ProfessionalService`: Harmonização Humana, com o Filipe como fundador, atendimento online no Brasil e os três formatos (Mensagem, sessão individual e Jornada) como serviços, **sem preço na primeira versão** (o preço entra aqui só quando os valores entrarem na página).
+- `ProfessionalService`: Harmonização Humana, com o Filipe como fundador, atendimento online no Brasil e os produtos de cada escopo (Relaxamento, Orientação e Transformação) como serviços, **sem preço** (o preço entra aqui só quando os valores entrarem na página).
 - `WebSite` e `BreadcrumbList`.
 - `VideoObject` para cada depoimento em vídeo que aparecer na página.
 Nos depoimentos em vídeo: *A transcrição de cada vídeo vai também nos dados estruturados do vídeo (campo `transcript` do `VideoObject`).*
