@@ -8,7 +8,8 @@ sempre em português, em linguagem simples, sem jargão técnico, uma coisa de c
 
 - **O que é:** site da Harmonização Humana (leitura energética e transformação), de Filipe Morgado.
   No ar em https://harmonizacaohumana.com.br. Três páginas: Início, A Jornada (formatos: Mensagem, sessão
-  individual e Jornada de 10 semanas) e Sobre. Versão visual "Solar". Versão 1 fechada em 06/10/2026.
+  individual e Jornada de 10 semanas) e Sobre. Versão visual "Solar". Versão 1 no ar desde 06/10/2026; a versão 2.0
+  (uma página por escopo) está em construção no branch `versao-2.0` (ver "Publicação", abaixo).
 - **Como funciona:** site estático, Node 22 sem dependências. `node scripts/build.mjs` monta `dist/` a partir de
   `paginas/*.mjs` (textos em HTML), `scripts/partes.mjs` (topo, rodapé, head) e `site.config.json`
   (valores únicos: WhatsApp, links, Umami). Estilo em `src/css/site.css`; comportamento em `src/js/site.js`.
@@ -59,7 +60,8 @@ As regras de escrita e de oferta não têm versão própria aqui; cada uma mora 
 
 ## Como trabalhar
 
-- Antes de mexer: `git pull origin main` (a tarefa das lives faz commits sozinha). Envie só para o `main`.
+- Antes de mexer: `git pull` no branch em que vai trabalhar (a tarefa das lives faz commits sozinha no `main`).
+  Ajuste da versão no ar vai para o `main`; a construção da versão 2.0, para o `versao-2.0` (ver "Publicação", abaixo).
 - Teste local: `node scripts/build.mjs` e `node scripts/serve.mjs` (http://localhost:8080). Este ambiente não
   abre o site no ar nem o YouTube: para conferir o que está publicado, rode no GitHub as tarefas "Conferir…".
 - Mudança pequena e direta: faça, confira, envie e diga em poucas linhas o que mudou. Texto novo ou mudança em
@@ -94,8 +96,14 @@ pós-live abre com "Ep NN no site: guia e temas.", depois que a ação trouxe o 
   temas não esperam pelo resumo.
 
 Publicação: o Netlify publica o branch `main` em harmonizacaohumana.com.br.
-A primeira versão fechou em 06/10/2026. Daqui em diante o trabalho vai só para o `main`
-(o `claude/site-solar` ficou parado como registro da versão 1).
+As versões guardadas: o `claude/site-solar` é o começo da versão 1, a versão alfa, fechada em 06/10/2026; o
+`versao-1.0` é a versão 1 com os ajustes feitos depois, uma cópia exata do que estava no ar em 10/12/2026, quando
+começou a versão 2.0. Os dois ficam parados, como registro.
+A versão 2.0 (uma página por escopo: Relaxamento, Orientação e Transformação) se constrói no branch `versao-2.0`,
+separado do `main`, para nada mudar no site que está no ar durante a construção; ela só vai para o `main`, e daí
+para o ar, quando estiver pronta e o Filipe disser que pode (Filipe, 10/12/2026). Até lá, o `main` recebe só os
+ajustes da versão no ar e os commits da tarefa das lives, e o `versao-2.0` traz o `main` de tempos em tempos (merge),
+para não ficar para trás nos dados das lives.
 A tarefa diária das lives faz commits no `main`: antes de enviar, trazer o `main` (pull/merge).
 Imagens: quando uma parte pedir imagem nova, deixar o lugar reservado no site (`.imagem-reservada`) e
 escrever o prompt em `docs/imagens-a-gerar.md`; o Filipe pede ao Aruan.
