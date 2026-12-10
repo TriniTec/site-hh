@@ -48,6 +48,15 @@ sempre em português, em linguagem simples, sem jargão técnico, uma coisa de c
 - **Pendências:** lista "Para fazer depois" no README (PDF de apresentação esperando revisão do Filipe, fotos
   para o Aruan, versão com mais respiro, modo noite).
 
+## Leia junto, antes de escrever ou mudar qualquer texto do site
+
+As regras de escrita e de oferta não têm versão própria aqui; cada uma mora no arquivo dono, e a sessão abre os arquivos antes de mexer em texto (o site fica fora da pasta da casa, então eles não chegam sozinhos):
+
+- `Terapeuta Consciencial/regras/escrita.md` (raiz da casa): "Meu nome é Filipe" (nunca "Sou Filipe" nem "Eu sou o Filipe"), frase sem pronome oblíquo no começo, sem travessão como pontuação.
+- `harmonizacao-humana/regras/escrita-hh.md`: o aviso legal palavra por palavra, o convite como pergunta, o verbo "buscando", sem emoji, a orientação sobre gênero.
+- `harmonizacao-humana/00-documentacao/projeto/oferta.md`: a Mensagem descrita pelo que aparece, nunca como tratamento ou harmonização.
+- `harmonizacao-humana/00-documentacao/site/principal.md`, "Limites": o aviso de saúde no rodapé não sai.
+
 ## Como trabalhar
 
 - Antes de mexer: `git pull origin main` (a tarefa das lives faz commits sozinha). Envie só para o `main`.
@@ -79,20 +88,10 @@ pós-live abre com "Ep NN no site: guia e temas.", depois que a ação trouxe o 
   topo da descrição"), sem a linha da mensagem ser mais a primeira.
 - **Sem o minuto do vídeo** ("A mensagem começa em 10:02") e sem o que só faz sentido no YouTube (capítulos, o
   aviso do vídeo só da mensagem). Do tamanho dos outros resumos da página (até umas 460 letras), com as regras de
-  linguagem abaixo e só o que a descrição diz, sem acrescentar.
+  "Leia junto" (acima) e só o que a descrição diz, sem acrescentar.
 - É texto novo: vai ao Filipe (pelo relatório à gerente) com o texto proposto, e entra no `main` depois do
   "pode" dele, registrado em `docs/historico-de-textos.md`. Até lá a página mostra o automático, e o guia e os
   temas não esperam pelo resumo.
-
-## Regras de linguagem do Filipe, para todo texto do site
-
-- **Nunca "sou Filipe" / "eu sou o Filipe".** Sempre "meu nome é Filipe" (ex.: "Oi, meu nome é Filipe.").
-- Não começar frase com pronome oblíquo átono ("Me vejo", "Me conta", "Te"). Reescrever a frase.
-- Sem travessão no meio de frase.
-- A Mensagem é descrita pelo que aparece, nunca como tratamento ou harmonização: "A Mensagem aponta. A sessão trabalha."
-- O aviso de saúde no rodapé não sai.
-- Convite é pergunta, o verbo "buscando", sem emoji no texto do site e a orientação sobre gênero: moram em
-  `harmonizacao-humana/regras/escrita-hh.md`, que é a dona (sem versão própria aqui).
 
 Publicação: o Netlify publica o branch `main` em harmonizacaohumana.com.br.
 A primeira versão fechou em 06/10/2026. Daqui em diante o trabalho vai só para o `main`

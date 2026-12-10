@@ -1,12 +1,12 @@
 # Decisões do site, com o motivo
 
-Aqui ficam as decisões do site da Harmonização Humana que têm um porquê que o código e o `site.config.json` não mostram. Elas vieram da Parte 7 e da Parte 8 do antigo documento 02 da documentação (versão 1, que deixou de ser documento vivo em 09/12/2026). O que o site é e os limites dele moram na documentação (`00-documentacao/site/principal.md`); o texto e o como fazer são deste repositório. Os trechos foram copiados por comando. Onde o texto cita "documento 04", "05", "06" ou "07", são documentos da versão 1 da documentação.
+Aqui ficam as decisões do site da Harmonização Humana que têm um porquê que o código e o `site.config.json` não mostram. Elas vieram da Parte 7 e da Parte 8 do antigo documento 02 da documentação (versão 1, que deixou de ser documento vivo em 09/12/2026): desde então as decisões técnicas moram só aqui. O que o site é e os limites dele moram na documentação (`00-documentacao/site/principal.md`); o texto e o como fazer são deste repositório. Os trechos foram copiados por comando. As citações da documentação apontam os arquivos da versão 2, em `harmonizacao-humana/00-documentacao/` (abaixo, `00-documentacao/`).
 
 Quando uma decisão daqui mudar, este arquivo muda junto, e o motivo novo entra no lugar do antigo.
 
 ## Títulos e descrições para o Google
 
-Recomendação do próprio Google (Search Central, verificado em 24/09): título descritivo e conciso, um diferente para cada página, nome do site no começo ou no fim, separadores como hífen, dois-pontos ou barra vertical. Não existe limite oficial de caracteres; na prática, cerca de 60 aparecem inteiros. "Leitura energética" tem busca e vai na frente; "harmonização humana" ainda não tem e vai no fim (documento 04, Parte 12).
+Recomendação do próprio Google (Search Central, verificado em 24/09): título descritivo e conciso, um diferente para cada página, nome do site no começo ou no fim, separadores como hífen, dois-pontos ou barra vertical. Não existe limite oficial de caracteres; na prática, cerca de 60 aparecem inteiros. "Leitura energética" tem busca e vai na frente; "harmonização humana" ainda não tem e vai no fim (`00-documentacao/youtube/principal.md`, "As palavras", e `00-documentacao/pesquisa/busca-no-youtube.md`).
 
 | Página | Título |
 |---|---|
@@ -68,7 +68,7 @@ Meta definida pelo Filipe em 09/12/2026 para os sites de posicionamento.
 - O `leituraenergetica.com.br` redirecionando com 301 (já previsto).
 - Perfil da Empresa no Google (Google Maps): o campo de WhatsApp do perfil leva o link direto, a única exceção à regra dos links ("Links do WhatsApp", abaixo, a linha do `/maps`).
 
-**O que mais pesa para aparecer nas respostas das IAs**, segundo o estudo citado na base da Trini: o nome sendo dito e escrito em outros lugares, principalmente no YouTube. O endereço do site está na descrição de cada vídeo e na do canal (documento 04, Parte 2), e é dito em voz alta no fecho das lives (documento 07).
+**O que mais pesa para aparecer nas respostas das IAs**, segundo o estudo citado na base da Trini: o nome sendo dito e escrito em outros lugares, principalmente no YouTube. O endereço do site está na descrição de cada vídeo e na do canal (`00-documentacao/youtube/principal.md`, "Nome e endereço", e `links-do-canal.md`, na mesma pasta), e é dito em voz alta no fecho das lives (`00-documentacao/live/principal.md`, "Parte 5 · O fecho").
 
 ## Links do WhatsApp: os motivos
 
@@ -78,7 +78,7 @@ Meta definida pelo Filipe em 09/12/2026 para os sites de posicionamento.
 
 > **O YouTube leva ao WhatsApp pelo endereço dele:** o bloco fixo da descrição de todo vídeo longo traz o `/youtube`; o vídeo da mensagem traz também o `/youtube-mensagem` no convite, e o da meditação, o `/youtube-meditacao`. Como o endereço passa pelo site, o número não aparece na descrição, e trocar o número não muda nenhum vídeo. **O guia em PDF continua apontando para o site:** é arquivo distribuído; quem copiou, copiou. A fonte única dos links é o mapa citado acima (o artifact "HH Links de WhatsApp").
 
-> **Se um dia o nome de usuário do WhatsApp substituir o número** (`@filipemorgado.wa`, reservado; documento 04, Parte 2), a troca também é só no `site.config.json`. Antes, conferir se o link por nome de usuário aceita a mensagem pronta: se não aceitar, o sinal de origem se perde, e vale pesar saber a origem contra não expor o número (a origem pode ser perguntada na conversa).
+> **Se um dia o nome de usuário do WhatsApp substituir o número** (`@filipemorgado.wa`, reservado; `00-documentacao/projeto/principal.md`, "Contato"), a troca também é só no `site.config.json`. Antes, conferir se o link por nome de usuário aceita a mensagem pronta: se não aceitar, o sinal de origem se perde, e vale pesar saber a origem contra não expor o número (a origem pode ser perguntada na conversa).
 
 ## Imagem de compartilhamento
 
@@ -102,10 +102,10 @@ Três cards automáticos no bloco 8: miniatura, título, data e, quando houver, 
 
 O que isso pede do pós-live:
 
-- **A ordem da playlist manda.** O site mostra os três primeiros vídeos na ordem em que estão na playlist, sem reordenar. A mais nova fica no topo (ordem automática por data de inclusão, documento 04, Parte 6). A live agendada nasce fora da playlist e entra quando ganha a miniatura, na semana dela: a playlist compartilhada mostra a imagem da primeira live da lista, e a agendada ainda tem a imagem genérica.
+- **A ordem da playlist manda.** O site mostra os três primeiros vídeos na ordem em que estão na playlist, sem reordenar. A mais nova fica no topo (ordem automática por data de inclusão, `00-documentacao/youtube/principal.md`, "As playlists"). A live agendada nasce fora da playlist e entra quando ganha a miniatura, na semana dela: a playlist compartilhada mostra a imagem da primeira live da lista, e a agendada ainda tem a imagem genérica.
 - **A data do card** é o dia em que a live foi ao vivo. A live que ainda vai acontecer não ganha card, mesmo depois de entrar na playlist: o site mostra o que a pessoa pode ver agora.
 - **A faixa da live.** No horário da live, todas as páginas mostram no alto uma faixa com o link dela: nos 10 minutos antes do início, "Ao vivo em N min", contando minuto a minuto; do início até 90 minutos depois, "Ao vivo agora". Antes do início ela nunca diz "agora". A hora vem da aba "Ao vivo" do canal, lida na segunda e no dia da live, seja qual for o dia da semana (às 8h e às 17h), e nada fica fixo no código, nem o dia: se o horário mudar, o site acompanha na leitura seguinte.
-- **O botão "Ver o guia da live"** aparece sozinho quando o link do PDF está na descrição do vídeo, numa linha com a palavra "guia" (a linha do guia, logo abaixo das três do topo, documento 04, Parte 4). O site não lê o comentário fixado.
+- **O botão "Ver o guia da live"** aparece sozinho quando o link do PDF está na descrição do vídeo, numa linha com a palavra "guia" (a linha do guia, logo abaixo das três do topo; `skill-pos-live/referencia/templates.md`, "Três linhas do topo da descrição"). O site não lê o comentário fixado.
 
 Para quem implementar:
 
@@ -114,7 +114,7 @@ Para quem implementar:
 - Três e não cinco: no celular, cinco viram rolagem longa no meio da Home.
 - Quando a página de acervo existir, o botão `Ver todas as leituras` passa a apontar para ela.
 
-*Nota: os três cards se atualizam sozinhos (Parte 7, "As últimas lives"). Cada card leva para o vídeo no YouTube, onde a pessoa pode comentar e interagir. Este é o único bloco do site que muda com frequência, e muda sem ninguém mexer.*
+*Nota: os três cards se atualizam sozinhos (seção "As últimas lives", acima). Cada card leva para o vídeo no YouTube, onde a pessoa pode comentar e interagir. Este é o único bloco do site que muda com frequência, e muda sem ninguém mexer.*
 
 ## Guias das leituras ao vivo
 
@@ -138,7 +138,7 @@ O guia da ANPD sobre cookies (2022) diz que cookies estritamente necessários n�
 - **Depois do toque, o player usa o modo de privacidade avançada do YouTube** (o endereço `youtube-nocookie.com`).
 - **No fim de um depoimento**, o player é configurado para sugerir só vídeos do próprio canal. O YouTube não permite desligar as sugestões por completo, e o site não troca o player sozinho quando o vídeo acaba: seria invasivo demais e tiraria a liberdade de quem está assistindo.
 
-**Fontes:** DM Sans e Manrope hospedadas junto com o site, não carregadas do Google Fonts (documento 06).
+**Fontes:** DM Sans e Manrope hospedadas junto com o site, não carregadas do Google Fonts (`00-documentacao/projeto/identidade.md`, "As fontes").
 
 ## Comportamento e infraestrutura
 
@@ -147,7 +147,7 @@ O guia da ANPD sobre cookies (2022) diz que cookies estritamente necessários n�
 - Site estático, responsivo, **mobile-first**: a maioria das pessoas virá do Instagram, no celular.
 - Botão de WhatsApp acessível de forma fixa no mobile.
 - Carregamento rápido.
-- Acessibilidade mínima: textos alternativos em imagens, navegação por teclado funcionando, fonte que escala, contraste conforme a tabela do documento 06.
+- Acessibilidade mínima: textos alternativos em imagens, navegação por teclado funcionando, fonte que escala, contraste conforme as referências de `00-documentacao/projeto/identidade.md` ("Contraste fora do site") e o Design System.
 
 ## Hospedagem
 
@@ -185,11 +185,9 @@ As versões leves das imagens (cortadas, em WebP ou AVIF) são feitas na constru
 
 ## Manutenção: o que fica fácil de editar
 
-## Parte 8 · Manutenção
-
 Deixar fácil de editar:
 
-- **Trocar o número do WhatsApp, uma mensagem pronta, ou passar para o nome de usuário quando ele ficar ativo:** muda só o `site.config.json` (Parte 7, "Links do WhatsApp").
+- **Trocar o número do WhatsApp, uma mensagem pronta, ou passar para o nome de usuário quando ele ficar ativo:** muda só o `site.config.json` (seção "Links do WhatsApp: os motivos", acima).
 - Acrescentar depoimentos que surgirem das próprias lives.
 - A linha sobre horários limitados de jornada, quando os cinco estiverem ocupados: vira lista de espera.
 - O prazo da Mensagem ("em geral em um ou dois dias úteis"), se a fila crescer. É uma linha num lugar só.
