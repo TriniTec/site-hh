@@ -96,7 +96,7 @@ Este trabalho não substitui o acompanhamento de médicos, psicólogos, psiquiat
 - [Início](${cfg.dominio}/): os três caminhos (Relaxamento, Orientação e Transformação), as leituras ao vivo com os guias e os depoimentos.
 - [Relaxamento](${cfg.dominio}/relaxamento): para se sentir melhor e voltar para si. Meditação Guiada (gratuita, no YouTube), Momento de Silêncio e Eleva Ambiente.
 - [Orientação](${cfg.dominio}/orientacao): para entender o que está acontecendo e para onde ir. Mensagem Espiritual em áudio, com ou sem tema, e Acompanhamento Espiritual.
-- [Transformação](${cfg.dominio}/transformacao): para mudar o que prende. Como a leitura acontece (percepção, consciência, orientação, transformação), Ativação Energética, Leitura Energética e a Jornada de Harmonização Humana de dez sessões.
+- [Transformação](${cfg.dominio}/transformacao): para mudar o que prende. Como a leitura acontece (percepção, consciência, orientação, transformação), Ativação Energética, Leitura Energética e a Jornada de Harmonização Humana de dez sessões. Também a leitura presencial.
 - [Sobre](${cfg.dominio}/sobre): quem é Filipe Morgado.
 
 ## Canais

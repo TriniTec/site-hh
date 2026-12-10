@@ -57,7 +57,7 @@ export const menu = [
 export const produtosPorEscopo = [
   ['Relaxamento', '/relaxamento', [['Meditação Guiada', 'meditacao'], ['Momento de Silêncio', 'momento-de-silencio'], ['Eleva Ambiente', 'eleva-ambiente']]],
   ['Orientação', '/orientacao', [['Mensagem Espiritual', 'mensagem'], ['Mensagem Espiritual com Tema', 'mensagem-tema'], ['Acompanhamento Espiritual', 'acompanhamento']]],
-  ['Transformação', '/transformacao', [['Ativação Energética', 'ativacao'], ['Leitura Energética', 'leitura'], ['Jornada de Harmonização Humana', 'jornada'], ['Leitura presencial', 'presencial']]],
+  ['Transformação', '/transformacao', [['Ativação Energética', 'ativacao'], ['Leitura Energética', 'leitura'], ['Jornada de Harmonização Humana', 'jornada'], ['Leitura Energética Presencial', 'presencial']]],
 ];
 
 // Símbolos do YouTube e do Instagram (cabeçalho, rodapé e Sobre), na cor do texto ao redor.
@@ -279,7 +279,7 @@ const catalogo = [
   ]],
   ['Orientação', '/orientacao', [
     ['Mensagem Espiritual', 'Uma mensagem curta, de até cinco minutos, enviada em áudio.'],
-    ['Mensagem Espiritual com Tema', 'Uma mensagem em áudio, de até cinco minutos, sobre um tema trazido pela pessoa.'],
+    ['Mensagem Espiritual com Tema', 'Uma mensagem em áudio sobre um tema trazido pela pessoa.'],
     ['Acompanhamento Espiritual', 'Duas Mensagens com Tema por mês e as práticas em grupo toda semana, mensal e sem fidelidade.'],
   ]],
   ['Transformação', '/transformacao', [

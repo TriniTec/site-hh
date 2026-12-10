@@ -171,7 +171,7 @@ ${caminhos({
       <div class="linha-tempo linha-tempo--tres">
         <div class="etapa surge"><b>Todos os dias</b><h3>Durante as dez semanas</h3><p>Energias enviadas também durante a noite, uma energia que acompanha você as 24 horas e o envio de Amor Incondicional.</p></div>
         <div class="etapa surge" style="--atraso:.1s"><b>Quando precisar</b><h3>Entre as sessões</h3><p>Uma Ativação Energética por semana, se precisar. E o Momento de Silêncio e o Eleva Ambiente, sempre que quiser.</p></div>
-        <div class="etapa surge" style="--atraso:.2s"><b>Depois</b><h3>Dois meses de cuidado</h3><p>Depois da última sessão: as energias da noite, o Momento de Silêncio e o Eleva Ambiente toda semana, e uma sessão extra com valor de pacote, se precisar.</p></div>
+        <div class="etapa surge" style="--atraso:.2s"><b>Depois</b><h3>Dois meses de cuidado</h3><p>Depois da última sessão: as energias da noite, todos os dias; o Momento de Silêncio e o Eleva Ambiente, toda semana; e uma sessão extra com valor de pacote, se precisar.</p></div>
       </div>
 
       <h3 class="surge" style="margin-top:88px;font-size:clamp(1.5rem,2.4vw,2rem)">O que a Jornada busca</h3>
@@ -226,7 +226,7 @@ ${proximaLive({ cfg, L, aoVivo, playlist: {
   return {
     caminho: '/transformacao', arquivo: 'transformacao.html', atual: 'transformacao',
     titulo: 'Leitura energética e transformação | Harmonização Humana',
-    descricao: 'Você sabe que quer mudar, mas sozinha ainda não conseguiu. Ativação Energética, Leitura Energética e a Jornada de Harmonização Humana, sem precisar contar sua história.',
+    descricao: 'Você sabe que quer mudar, mas sozinha ainda não conseguiu. Ativação Energética, Leitura Energética e a Jornada de Harmonização Humana.',
     jsonld,
     preload: ['<link rel="preload" as="image" href="/img/filipe-retrato-sorrindo-640.webp" imagesrcset="/img/filipe-retrato-sorrindo-640.webp 640w, /img/filipe-retrato-sorrindo-1200.webp 1200w" imagesizes="(min-width: 900px) 520px, 90vw" fetchpriority="high">'],
     conteudo,

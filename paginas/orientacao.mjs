@@ -39,7 +39,7 @@ ${caminhos({
         botao: 'Pedir uma Mensagem', href: L.whatsappMensagem, evento: 'pedir-mensagem', L,
       },
       {
-        id: 'mensagem-tema', tag: 'Até 5 minutos · em áudio', nome: 'Mensagem Espiritual com Tema',
+        id: 'mensagem-tema', tag: 'Em áudio · com um tema', nome: 'Mensagem Espiritual com Tema',
         para: 'Para quando você tem uma pergunta ou uma questão que quer olhar.',
         textos: ['Você envia seu nome completo, sua data de nascimento e o tema, numa frase: uma pergunta, uma situação, uma área da vida. Eu devolvo, em áudio, o que aparecer para você sobre ele.'],
         botao: 'Pedir uma Mensagem com Tema', href: L.whatsappMensagemTema, evento: 'pedir-mensagem-tema', L,

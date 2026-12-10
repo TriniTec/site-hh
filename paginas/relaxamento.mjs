@@ -39,17 +39,17 @@ ${caminhos({
       },
       {
         id: 'momento-de-silencio', tag: 'Toda semana · horário marcado', nome: 'Momento de Silêncio',
-        para: 'Uma meditação com ajuda, para quando é difícil se concentrar sozinha.',
+        para: 'Uma meditação com ajuda, para quando é difícil se concentrar sem apoio.',
         textos: [
-          'No horário marcado, você se deita, sem tela e sem chamada, e recebe a energia que eu envio para o grupo. Um mergulho em si mesma, buscando também abrir caminhos.',
-          'Se quiser, você pode trazer uma questão sua, e eu faço junto uma Ativação Energética para ela.',
+          'No horário marcado, você se deita, sem tela e sem chamada, e recebe a energia que eu envio para o grupo. Um mergulho em si, buscando também abrir caminhos.',
+          'Se quiser, à parte, você pode trazer uma questão sua, e eu faço junto uma Ativação Energética para ela.',
         ],
         botao: 'Quero o Momento de Silêncio', href: L.whatsappMomentoSilencio, evento: 'quero-momento-de-silencio', L,
       },
       {
         id: 'eleva-ambiente', tag: 'Toda semana · você não precisa fazer nada', nome: 'Eleva Ambiente',
         para: 'Para a sua casa ou o seu trabalho.',
-        textos: ['A limpeza e a elevação da energia dos ambientes onde você vive e trabalha. No horário marcado, eu faço para todos os ambientes do grupo ao mesmo tempo. Você não precisa fazer nada nem estar atenta.'],
+        textos: ['A limpeza e a elevação da energia dos ambientes onde você vive e trabalha. No horário marcado, eu faço para todos os ambientes do grupo ao mesmo tempo. Você não precisa fazer nada nem prestar atenção ao horário.'],
         botao: 'Quero o Eleva Ambiente', href: L.whatsappElevaAmbiente, evento: 'quero-eleva-ambiente', L,
       },
     ],
