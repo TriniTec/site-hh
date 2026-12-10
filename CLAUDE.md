@@ -7,9 +7,12 @@ sempre em português, em linguagem simples, sem jargão técnico, uma coisa de c
 ## O projeto em 1 minuto
 
 - **O que é:** site da Harmonização Humana (leitura energética e transformação), de Filipe Morgado.
-  No ar em https://harmonizacaohumana.com.br. Três páginas: Início, A Jornada (formatos: Mensagem, sessão
-  individual e Jornada de 10 semanas) e Sobre. Versão visual "Solar". Versão 1 no ar desde 06/10/2026; a versão 2.0
-  (uma página por escopo) está em construção no branch `versao-2.0` (ver "Publicação", abaixo).
+  No ar em https://harmonizacaohumana.com.br. Versão visual "Solar". Versão 1 no ar desde 06/10/2026; a versão 2.0
+  está em construção no branch `versao-2.0` (ver "Publicação", abaixo). Na versão 2.0, cinco páginas no menu:
+  Início (o gancho, as três portas, a live com os guias das três últimas lives, os depoimentos), uma página por
+  escopo (Relaxamento, Orientação e Transformação: a dor primeiro, depois os produtos em ordem crescente, cada um com
+  o seu botão de WhatsApp, a próxima live, a playlist da página e a ligação com o escopo seguinte) e Sobre. O
+  endereço antigo `/a-jornada` leva para a Transformação.
 - **Como funciona:** site estático, Node 22 sem dependências. `node scripts/build.mjs` monta `dist/` a partir de
   `paginas/*.mjs` (textos em HTML), `scripts/partes.mjs` (topo, rodapé, head) e `site.config.json`
   (valores únicos: WhatsApp, links, Umami). Estilo em `src/css/site.css`; comportamento em `src/js/site.js`.

@@ -146,6 +146,46 @@
     });
   }
 
+  // Menu do celular e de telas médias: o botão "Menu" abre e fecha. Sem JavaScript o botão fica escondido e o menu
+  // aparece aberto, numa linha abaixo da marca. Fecha no Esc, num toque fora e ao escolher um item.
+  var topoEl = document.querySelector('.topo');
+  var abrir = document.querySelector('.topo__abrir');
+  if (topoEl && abrir) {
+    abrir.hidden = false;
+    var mudar = function (aberto) {
+      topoEl.classList.toggle('menu-aberto', aberto);
+      abrir.setAttribute('aria-expanded', String(aberto));
+    };
+    abrir.addEventListener('click', function () { mudar(!topoEl.classList.contains('menu-aberto')); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && topoEl.classList.contains('menu-aberto')) { mudar(false); abrir.focus(); } });
+    document.addEventListener('click', function (e) { if (!topoEl.contains(e.target)) mudar(false); });
+    topoEl.querySelectorAll('.topo__nav a').forEach(function (a) { a.addEventListener('click', function () { mudar(false); }); });
+  }
+
+  // A próxima live, nas páginas de escopo: depois que ela termina (90 minutos depois do início), a data sai e entra o
+  // texto de sempre, com o botão para o canal, até a ação "Atualizar lives" trazer a seguinte.
+  var proxima = document.querySelector('[data-live-proxima]');
+  if (proxima) {
+    var fimLive = Date.parse(proxima.getAttribute('data-live-proxima')) + 90 * 60e3;
+    if (Date.now() > fimLive) {
+      proxima.hidden = true;
+      var sempreLive = document.querySelector('[data-live-sempre]');
+      if (sempreLive) sempreLive.hidden = false;
+      var linkLive = document.querySelector('[data-live-link]');
+      var canal = document.querySelector('.topo__redes a[aria-label="YouTube"]');
+      if (linkLive && canal) linkLive.href = canal.href;
+      var rotulo = document.querySelector('[data-live-rotulo]');
+      if (rotulo) rotulo.textContent = 'Ir para o canal';
+    }
+  }
+
+  // Links da página "A Jornada" da versão 1: o endereço leva para a Transformação (netlify.toml); a Mensagem agora
+  // mora na Orientação, e a sessão virou a Leitura Energética.
+  if (location.pathname.replace(/\/$/, '') === '/transformacao') {
+    if (location.hash === '#mensagem') location.replace('/orientacao#mensagem');
+    else if (location.hash === '#sessao') location.replace('#leitura');
+  }
+
   // Depoimentos em vídeo: a imagem dá lugar ao player só depois do toque (youtube-nocookie.com).
   document.querySelectorAll('[data-video]').forEach(function (botao) {
     botao.addEventListener('click', function () {

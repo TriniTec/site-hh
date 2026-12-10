@@ -1,4 +1,4 @@
-// Peças comuns às três páginas: <head>, topo, rodapé, botões.
+// Peças comuns a todas as páginas: <head>, topo, rodapé, botões.
 // Todos os links de WhatsApp saem de site.config.json (um lugar para trocar).
 
 export const esc = (s = '') =>
@@ -19,17 +19,46 @@ export function links(cfg) {
   // não aparece no site e todo acesso de WhatsApp segue o mesmo caminho. Sem subdomínio, link wa.me direto.
   const direto = whatsappOrigens(cfg);
   const wa = (origem) => (cfg.whatsappSubdominio ? `https://${cfg.whatsappSubdominio}/${origem}` : direto[origem]);
+  const lista = (id) => (id ? `https://www.youtube.com/playlist?list=${id}` : '');
+  const pl = cfg.playlists || {};
   return {
     whatsapp: wa('site'),
     whatsappMensagem: wa('mensagem'),
-    whatsappSessao: wa('sessao'),
+    whatsappMensagemTema: wa('mensagem-tema'),
+    whatsappAcompanhamento: wa('acompanhamento'),
+    whatsappLeitura: wa('leitura'),
+    whatsappAtivacao: wa('ativacao'),
+    whatsappAtivacao7: wa('ativacao-7-dias'),
+    whatsappPresencial: wa('presencial'),
     whatsappJornada: wa('jornada'),
+    whatsappMomentoSilencio: wa('momento-de-silencio'),
+    whatsappElevaAmbiente: wa('eleva-ambiente'),
     whatsappGuias: wa('guias'),
-    playlist: `https://www.youtube.com/playlist?list=${cfg.playlistLives}`,
+    playlist: lista(cfg.playlistLives),
+    playlistMeditacao: lista(pl.meditacao),
+    playlistMensagem: lista(pl.mensagem),
+    playlistLeituras: lista(pl.leituras),
     youtube: cfg.youtube,
     instagram: cfg.instagram,
   };
 }
+
+// As páginas do menu, na ordem (Filipe, 10/12/2026). A página dos guias fica fora: é reservada.
+export const menu = [
+  ['inicio', 'Início', '/'],
+  ['relaxamento', 'Relaxamento', '/relaxamento'],
+  ['orientacao', 'Orientação', '/orientacao'],
+  ['transformacao', 'Transformação', '/transformacao'],
+  ['sobre', 'Sobre', '/sobre'],
+];
+
+// Os produtos de cada escopo, para o rodapé (repetido em todas as páginas: é por ali que chega quem busca
+// "meditação" ou "mensagem espiritual"). Os nomes são os da oferta (00-documentacao/projeto/oferta.md).
+export const produtosPorEscopo = [
+  ['Relaxamento', '/relaxamento', [['Meditação Guiada', 'meditacao'], ['Momento de Silêncio', 'momento-de-silencio'], ['Eleva Ambiente', 'eleva-ambiente']]],
+  ['Orientação', '/orientacao', [['Mensagem Espiritual', 'mensagem'], ['Mensagem Espiritual com Tema', 'mensagem-tema'], ['Acompanhamento Espiritual', 'acompanhamento']]],
+  ['Transformação', '/transformacao', [['Ativação Energética', 'ativacao'], ['Leitura Energética', 'leitura'], ['Jornada de Harmonização Humana', 'jornada'], ['Leitura Energética Presencial', 'presencial']]],
+];
 
 // Símbolos do YouTube e do Instagram (cabeçalho, rodapé e Sobre), na cor do texto ao redor.
 export const youtubeIcone = `<svg class="rede" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>`;
@@ -87,28 +116,27 @@ ${umami}
 </head>`;
 }
 
+// Cinco páginas no menu. No computador, o menu fica na linha do topo; no celular e em telas médias, abre pelo botão
+// "Menu" (o site.js liga e desliga). Sem JavaScript, o menu aparece aberto, numa linha abaixo da marca.
 export function topo({ L, atual }) {
-  const itens = [
-    ['inicio', 'Início', '/'],
-    ['jornada', 'A Jornada', '/a-jornada'],
-    ['sobre', 'Sobre', '/sobre'],
-  ];
   return `<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="topo">
   <div class="dentro topo__dentro">
     <a class="topo__marca" href="/" aria-label="Harmonização Humana, página inicial">
       <img src="/img/hh-logo-96.webp" width="40" height="40" alt=""><span>Harmonização Humana</span>
     </a>
-    <nav aria-label="Principal" class="topo__nav" style="margin-left:auto">
+    <nav aria-label="Principal" class="topo__nav" id="menu-principal">
       <ul class="topo__menu">
-        ${itens.map(([id, nome, href]) => `<li><a href="${href}"${atual === id ? ' aria-current="page"' : ''}>${nome}</a></li>`).join('\n        ')}
+        ${menu.map(([id, nome, href]) => `<li><a href="${href}"${atual === id ? ' aria-current="page"' : ''}>${nome}</a></li>`).join('\n        ')}
       </ul>
+      <p class="topo__nav-botao">${botaoConversar(L, { evento: 'quero-conversar-menu' })}</p>
     </nav>
     <ul class="topo__redes">
       <li><a href="${esc(L.youtube)}" target="_blank" rel="noopener" aria-label="YouTube" data-umami-event="youtube-topo">${youtubeIcone}</a></li>
       <li><a href="${esc(L.instagram)}" target="_blank" rel="noopener" aria-label="Instagram" data-umami-event="instagram-topo">${instagramIcone}</a></li>
     </ul>
     ${botaoConversar(L, { classe: 'topo__botao', evento: 'quero-conversar-topo' })}
+    <button class="topo__abrir" type="button" aria-expanded="false" aria-controls="menu-principal" hidden><span class="topo__tracos" aria-hidden="true"><i></i><i></i><i></i></span>Menu</button>
   </div>
 </header>`;
 }
@@ -121,14 +149,6 @@ export function rodape({ cfg, L }) {
         <p class="rodape__marca"><img src="/img/hh-logo-96.webp" width="52" height="52" alt="">Harmonização Humana</p>
         <p class="rodape__frase">Leitura e transformação para quem quer mudar.</p>
       </div>
-      <nav aria-label="Rodapé">
-        <h2>Navegue</h2>
-        <ul>
-          <li><a href="/">Início</a></li>
-          <li><a href="/a-jornada">A Jornada</a></li>
-          <li><a href="/sobre">Sobre</a></li>
-        </ul>
-      </nav>
       <div>
         <h2>Fale e acompanhe</h2>
         <ul>
@@ -138,6 +158,20 @@ export function rodape({ cfg, L }) {
         </ul>
       </div>
     </div>
+    <nav class="rodape__mapa" aria-label="Rodapé">
+      <div>
+        <h2>Navegue</h2>
+        <ul>
+          ${menu.map(([, nome, href]) => `<li><a href="${href}">${nome}</a></li>`).join('\n          ')}
+        </ul>
+      </div>
+      ${produtosPorEscopo.map(([escopo, href, itens]) => `<div>
+        <h2><a href="${href}">${escopo}</a></h2>
+        <ul>
+          ${itens.map(([nome, ancora]) => `<li><a href="${href}#${ancora}">${nome}</a></li>`).join('\n          ')}
+        </ul>
+      </div>`).join('\n      ')}
+    </nav>
     <div class="rodape__aviso">
       <p>Este trabalho não substitui o acompanhamento de médicos, psicólogos, psiquiatras e de outros profissionais de saúde. Não são feitas promessas de cura ou garantia de resultados.</p>
       <p>Privacidade: este site não usa cookies e não identifica quem visita. As visitas são contadas de forma anônima. O contato acontece pelo WhatsApp, por sua iniciativa. Os vídeos só carregam do YouTube quando você toca neles.</p>
@@ -185,6 +219,11 @@ const diasDaSemana = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta
 const naDia = (d) => (d === 0 || d === 6 ? 'no ' : 'na ') + diasDaSemana[d];
 const horaEscrita = (h, m) => `${h}h${m ? String(m).padStart(2, '0') : ''}`;
 const iconeCalendario = `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>`;
+// "quinta, 17/12, às 19h": a data de uma live (aoVivo.inicio, em UTC) na hora de Brasília.
+export function quandoLive(inicio) {
+  const sp = new Date(Date.parse(inicio) - 3 * 3600e3);
+  return `${diasDaSemana[sp.getUTCDay()]}, ${String(sp.getUTCDate()).padStart(2, '0')}/${String(sp.getUTCMonth() + 1).padStart(2, '0')}, às ${horaEscrita(sp.getUTCHours(), sp.getUTCMinutes())}`;
+}
 export function avisoDiaDaLive(aoVivo, cfg) {
   const sempre = cfg.liveDeSempre;
   const vazio = { faixa: '', janela: '' };
@@ -231,6 +270,25 @@ ${rodape({ cfg, L })}${aviso.janela ? '\n' + aviso.janela : ''}
 }
 
 // Dados estruturados comuns
+// O catálogo dos produtos, sem valores (o site não mostra preço). A descrição diz o formato, sem promessa.
+const catalogo = [
+  ['Relaxamento', '/relaxamento', [
+    ['Meditação Guiada', 'A meditação guiada que fecha cada leitura ao vivo, gratuita, no YouTube.'],
+    ['Momento de Silêncio', 'Prática em grupo, toda semana, num horário marcado: a pessoa se deita e recebe a energia.'],
+    ['Eleva Ambiente', 'Limpeza e elevação da energia de casas e locais de trabalho, em grupo, toda semana.'],
+  ]],
+  ['Orientação', '/orientacao', [
+    ['Mensagem Espiritual', 'Uma mensagem curta, de até cinco minutos, enviada em áudio.'],
+    ['Mensagem Espiritual com Tema', 'Uma mensagem em áudio sobre um tema trazido pela pessoa.'],
+    ['Acompanhamento Espiritual', 'Duas Mensagens com Tema por mês e as práticas em grupo toda semana, mensal e sem fidelidade.'],
+  ]],
+  ['Transformação', '/transformacao', [
+    ['Ativação Energética', 'Envio de energia com um propósito, num horário marcado, sem videochamada. Também em 7 dias.'],
+    ['Leitura Energética', 'Uma leitura de aproximadamente uma hora, por videochamada.'],
+    ['Jornada de Harmonização Humana', 'Dez sessões de aproximadamente uma hora, uma por semana.'],
+    ['Leitura Energética Presencial', 'Uma leitura de até uma hora, presencial.'],
+  ]],
+];
 export function jsonldBase(cfg) {
   const site = cfg.dominio;
   const person = {
@@ -251,15 +309,14 @@ export function jsonldBase(cfg) {
     description: 'Uma experiência de leitura e transformação para revelar o que precisa ser visto e trabalhar o que precisa mudar.',
     founder: { '@id': `${site}/sobre#filipe` },
     areaServed: { '@type': 'Country', name: 'Brasil' },
-    availableChannel: { '@type': 'ServiceChannel', serviceUrl: `${site}/a-jornada`, name: 'Atendimento online' },
+    availableChannel: { '@type': 'ServiceChannel', serviceUrl: `${site}/transformacao`, name: 'Atendimento online' },
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
-      name: 'Formatos',
-      itemListElement: [
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Mensagem', description: 'Uma mensagem curta, de até cinco minutos, enviada em áudio.' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Sessão individual', description: 'Um encontro de aproximadamente uma hora, por videochamada.' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'A Jornada', description: 'Dez sessões de aproximadamente uma hora, uma por semana.' } },
-      ],
+      name: 'Relaxamento, Orientação e Transformação',
+      itemListElement: catalogo.map(([escopo, caminho, itens]) => ({
+        '@type': 'OfferCatalog', name: escopo, url: `${site}${caminho}`,
+        itemListElement: itens.map(([nome, description]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: nome, description } })),
+      })),
     },
   };
   const website = { '@type': 'WebSite', '@id': `${site}/#site`, name: 'Harmonização Humana', url: `${site}/`, inLanguage: 'pt-BR', publisher: { '@id': `${site}/sobre#filipe` } };

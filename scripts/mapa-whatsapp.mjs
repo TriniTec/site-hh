@@ -21,7 +21,17 @@ const linhas = origens.map(([o, v]) => {
         <td data-rotulo="Sinal"><b>${esc(v.sinal || '')}</b></td>
       </tr>`;
 }).join('');
-const sinais = origens.map(([o, v]) => `\n      <li><b>${esc(v.sinal)}</b> → ${o === 'site' ? 'site (botões gerais)' : o === 'sessao' ? 'cartão da sessão individual' : o === 'jornada' ? 'cartão da Jornada' : o === 'mensagem' ? 'botão da Mensagem' : o === 'instagram' ? 'Instagram' : o === 'youtube-mensagem' ? 'vídeos de mensagem do YouTube' : o === 'youtube-meditacao' ? 'vídeo da meditação do YouTube' : o === 'live' ? 'chat das lives' : o === 'guias' ? 'página dos guias' : o === 'maps' ? 'Google Maps' : 'YouTube'}</li>`).join('');
+// De onde vem cada origem, na lista dos sinais. Origem nova sem rótulo aqui aparece com o próprio nome.
+const rotulos = {
+  site: 'site (botões gerais)', sessao: 'antigo cartão da sessão individual (versão 1)', jornada: 'cartão da Jornada',
+  mensagem: 'botão da Mensagem', leitura: 'cartão da Leitura Energética', ativacao: 'cartão da Ativação Energética',
+  'ativacao-7-dias': 'Ativação Energética de 7 Dias', presencial: 'bloco da leitura presencial',
+  'mensagem-tema': 'botão da Mensagem com Tema', acompanhamento: 'cartão do Acompanhamento Espiritual',
+  'momento-de-silencio': 'cartão do Momento de Silêncio', 'eleva-ambiente': 'cartão do Eleva Ambiente',
+  instagram: 'Instagram', youtube: 'YouTube', 'youtube-mensagem': 'vídeos de mensagem do YouTube',
+  'youtube-meditacao': 'vídeo da meditação do YouTube', live: 'chat das lives', guias: 'página dos guias', maps: 'Google Maps',
+};
+const sinais = origens.map(([o, v]) => `\n      <li><b>${esc(v.sinal)}</b> → ${rotulos[o] || o}</li>`).join('');
 
 const html = `<title>Links de WhatsApp da HH</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=Manrope:wght@400;600&display=swap">

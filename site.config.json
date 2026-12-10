@@ -16,27 +16,75 @@
     "origens": {
       "site": {
         "texto": "textoGeral",
-        "onde": "Site: botões \"Quero conversar\" (topo, Home, Sobre, chamada final, botão fixo do celular, rodapé)",
+        "onde": "Site: botões \"Quero conversar\" (topo, início, chamadas finais, botão fixo do celular, rodapé, menu do celular)",
         "para": "Conversa geral, de quem conheceu pelo site",
         "sinal": "\"saber mais\""
       },
       "sessao": {
         "texto": "textoSessao",
-        "onde": "Site: botão do cartão \"Sessão individual\" (página A Jornada)",
+        "onde": "Antigo botão do cartão \"Sessão individual\" (página A Jornada, até a versão 1). Fica para os links já compartilhados; no site 2.0 o botão da leitura é o /leitura",
         "para": "Interesse na sessão individual",
         "sinal": "\"sessão individual\""
       },
       "jornada": {
         "texto": "textoJornada",
-        "onde": "Site: botões do cartão \"A Jornada\" e \"Quero fazer a Jornada\" (página A Jornada)",
+        "onde": "Site: botões do cartão \"Jornada de Harmonização Humana\" e \"Quero fazer a Jornada\" (página Transformação)",
         "para": "Interesse na Jornada de 10 semanas",
         "sinal": "\"Jornada\""
       },
       "mensagem": {
         "texto": "textoMensagem",
-        "onde": "Site: botão \"Pedir uma Mensagem\" (página A Jornada). Também serve para divulgar a Mensagem fora do site",
+        "onde": "Site: botão \"Pedir uma Mensagem\" (página Orientação). Também serve para divulgar a Mensagem fora do site",
         "para": "Pedido da Mensagem em áudio",
         "sinal": "\"pedir uma Mensagem\""
+      },
+      "leitura": {
+        "texto": "textoLeitura",
+        "onde": "Site: botão do cartão \"Leitura Energética\" (página Transformação)",
+        "para": "Interesse na Leitura Energética (a sessão de até 1 hora)",
+        "sinal": "\"Leitura Energética\""
+      },
+      "ativacao": {
+        "texto": "textoAtivacao",
+        "onde": "Site: botão do cartão \"Ativação Energética\" (página Transformação)",
+        "para": "Interesse na Ativação Energética",
+        "sinal": "\"Ativação Energética.\""
+      },
+      "ativacao-7-dias": {
+        "texto": "textoAtivacao7",
+        "onde": "Site: link \"Quero a de 7 dias\" no cartão \"Ativação Energética\" (página Transformação)",
+        "para": "Interesse na Ativação Energética de 7 Dias",
+        "sinal": "\"7 Dias\""
+      },
+      "presencial": {
+        "texto": "textoPresencial",
+        "onde": "Site: botão do bloco \"Presencial\" (página Transformação)",
+        "para": "Interesse na leitura presencial (e na Jornada presencial)",
+        "sinal": "\"presencial\""
+      },
+      "mensagem-tema": {
+        "texto": "textoMensagemTema",
+        "onde": "Site: botão do cartão \"Mensagem Espiritual com Tema\" (página Orientação)",
+        "para": "Pedido da Mensagem com Tema",
+        "sinal": "\"com Tema\""
+      },
+      "acompanhamento": {
+        "texto": "textoAcompanhamento",
+        "onde": "Site: botão do cartão \"Acompanhamento Espiritual\" (página Orientação)",
+        "para": "Interesse no Acompanhamento Espiritual",
+        "sinal": "\"Acompanhamento\""
+      },
+      "momento-de-silencio": {
+        "texto": "textoMomentoSilencio",
+        "onde": "Site: botão do cartão \"Momento de Silêncio\" (página Relaxamento)",
+        "para": "Participar do Momento de Silêncio",
+        "sinal": "\"Momento de Silêncio\""
+      },
+      "eleva-ambiente": {
+        "texto": "textoElevaAmbiente",
+        "onde": "Site: botão do cartão \"Eleva Ambiente\" (página Relaxamento)",
+        "para": "Interesse no Eleva Ambiente",
+        "sinal": "\"Eleva Ambiente\""
       },
       "instagram": {
         "texto": "textoInstagram",
@@ -83,16 +131,32 @@
     },
     "textoLive": "Oi Filipe! Quero agendar uma sessão com você :)",
     "textoGuias": "Oi Filipe! Quero saber mais sobre as Leituras :)",
-    "textoMaps": "Oi Filipe! Encontrei a Harmonização Humana e quero entender como funciona :)"
+    "textoMaps": "Oi Filipe! Encontrei a Harmonização Humana e quero entender como funciona :)",
+    "textoLeitura": "Oi Filipe! Tenho interesse na Leitura Energética. Pode me contar mais? :)",
+    "textoAtivacao": "Oi Filipe! Tenho interesse na Ativação Energética. Pode me contar mais? :)",
+    "textoAtivacao7": "Oi Filipe! Tenho interesse na Ativação Energética de 7 Dias. Pode me contar mais? :)",
+    "textoPresencial": "Oi Filipe! Tenho interesse na leitura presencial. Pode me contar mais? :)",
+    "textoMensagemTema": "Oi Filipe! Quero pedir uma Mensagem com Tema :)",
+    "textoAcompanhamento": "Oi Filipe! Tenho interesse no Acompanhamento Espiritual. Pode me contar mais? :)",
+    "textoMomentoSilencio": "Oi Filipe! Quero participar do Momento de Silêncio :)",
+    "textoElevaAmbiente": "Oi Filipe! Tenho interesse no Eleva Ambiente. Pode me contar mais? :)"
   },
   "youtube": "https://www.youtube.com/@FilipeMorgadoHH",
   "instagram": "https://www.instagram.com/filipemorgado.hh",
   "playlistLives": "PLQbbN3rDJtEM",
-  "liveDeSempre": { "diaDaSemana": 4, "hora": "19:00" },
+  "liveDeSempre": {
+    "diaDaSemana": 4,
+    "hora": "19:00"
+  },
   "umamiWebsiteId": "471706c0-02ee-4b80-b339-d50430243247",
   "mensagemPrazo": "Entrega em geral em um ou dois dias úteis.",
   "playlistDepoimentos": "PLC8ZTQBtxNkk",
   "apresentacaoPdf": "",
   "whatsappSubdominio": "whatsapp.harmonizacaohumana.com.br",
-  "regraLinksWhatsapp": "Nos materiais públicos vai sempre o nosso endereço (os desta {onde}), que leva ao WhatsApp por dentro, pelo site.config.json. A única exceção é o perfil da empresa no Google Maps, que recusa o nosso endereço e leva o link direto (a linha do /maps)."
+  "regraLinksWhatsapp": "Nos materiais públicos vai sempre o nosso endereço (os desta {onde}), que leva ao WhatsApp por dentro, pelo site.config.json. A única exceção é o perfil da empresa no Google Maps, que recusa o nosso endereço e leva o link direto (a linha do /maps).",
+  "playlists": {
+    "meditacao": "PLYkx46Rn9zqI",
+    "mensagem": "PLHVoWMg6xg80",
+    "leituras": ""
+  }
 }
