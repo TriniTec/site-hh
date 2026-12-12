@@ -91,7 +91,12 @@ pós-live abre com "Ep NN no site: guia e temas.", depois que a ação trouxe o 
 - **Sem o minuto do vídeo** ("A mensagem começa em 10:02") e sem o que só faz sentido no YouTube (capítulos, o
   aviso do vídeo só da mensagem). Do tamanho dos outros resumos da página (até umas 460 letras), com as regras de
   "Leia junto" (acima) e só o que a descrição diz, sem acrescentar.
-- É texto novo: vai ao Filipe (pelo relatório à gerente) com o texto proposto, e entra no `main` depois do
+- **Antes de propor, abrir a conferência** (pedido do Filipe, 10/12 e 12/12): um subagente só de leitura, num
+  modelo barato (Sonnet ou Haiku, nunca Opus nem Fable), que recebe o resumo escrito e lê só o que o arquivo dono
+  manda. Quem recebe o quê, o que lê e o que responde: `harmonizacao-humana/regras/conferencia-texto-curto.md`
+  (o site não tem versão própria dele). Corrigir o que não passou e levar ao Filipe o texto com o resultado dela
+  numa linha. Vale também para qualquer outro texto público curto que a sessão escreva.
+- É texto novo: vai ao Filipe (pelo relatório à gerente) com o texto proposto e o resultado da conferência, e entra no `main` depois do
   "pode" dele, registrado em `docs/historico-de-textos.md`. Até lá a página mostra o automático, e o guia e os
   temas não esperam pelo resumo.
 
