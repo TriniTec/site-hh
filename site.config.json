@@ -13,6 +13,7 @@
     "textoYoutube": "Oi Filipe! Gostaria de saber mais sobre a Harmonização Humana :)",
     "textoYoutubeMensagem": "Oi Filipe! Assisti a uma Mensagem no YouTube e quero receber uma para mim :)",
     "textoYoutubeMeditacao": "Oi Filipe! Fiz a Meditação Guiada no YouTube e quero saber mais :)",
+    "textoYoutubeLeitura": "Oi Filipe! Assisti a uma Leitura no YouTube e quero uma para mim :)",
     "origens": {
       "site": {
         "texto": "textoGeral",
@@ -61,6 +62,12 @@
         "onde": "YouTube: descrição do vídeo da Meditação Guiada de cada live (o vídeo só dela)",
         "para": "Conversa de quem fez a Meditação Guiada no YouTube",
         "sinal": "\"Meditação Guiada\""
+      },
+      "youtube-leitura": {
+        "texto": "textoYoutubeLeitura",
+        "onde": "YouTube: descrição do vídeo da Leitura de cada live (o vídeo horizontal só dela)",
+        "para": "Pedido de Leitura, de quem assistiu a uma Leitura no YouTube",
+        "sinal": "\"Assisti a uma Leitura\""
       },
       "live": {
         "texto": "textoLive",

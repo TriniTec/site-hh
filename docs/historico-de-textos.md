@@ -249,3 +249,9 @@ Aparece sozinho quando a live agendada não cai na quinta às 19h (`liveDeSempre
 |---|---|---|---|
 | /ao-vivo/guias, Ep 13, temas | (episódio novo) | Felicidade, Desapego, Limites, Autocuidado | Filipe (temas aprovados, via gerente do pós-live) |
 | /ao-vivo/guias, Ep 13, resumo | Pelo código (automático). O resumo escrito espera o pode do Filipe. | Mensagem espiritual para hoje: no fim de um ciclo, deixar a luz entrar. A escuridão que mora em cada um é de onde pode emergir ainda mais luz. Na leitura ao vivo da Tati, o sacro mostrou correntes e pesos que já não servem, e a leitura buscou soltá-los sem remexer no passado; nos olhos, grandes portas e um olhar de amor que também sabe pôr limites. No fim, uma meditação guiada, para ligar a mente ao coração. (campo `resumo`, que prevalece) | Filipe (leu a primeira versão e corrigiu uma frase: o sacro mostrou as correntes, a Tati não as recebeu; "de resto tá ok", via gerente, 10/12) |
+
+## Link /youtube-leitura (14/12)
+
+| Onde | Antes | Depois | Pedido por |
+|---|---|---|---|
+| WhatsApp, origem `youtube-leitura` (descrição do vídeo da Leitura no YouTube) | (origem nova) | Oi Filipe! Assisti a uma Leitura no YouTube e quero uma para mim :) | Filipe (14/12, escolheu esta entre duas, via a unificação do Ep 13) |

@@ -76,7 +76,7 @@ Meta definida pelo Filipe em 09/12/2026 para os sites de posicionamento.
 
 - **Subdomínio, e não `/whatsapp/` no fim do endereço:** quem vê o link lê "whatsapp" logo no começo e já sabe para onde vai.
 
-> **O YouTube leva ao WhatsApp pelo endereço dele:** o bloco fixo da descrição de todo vídeo longo traz o `/youtube`; o vídeo da mensagem traz também o `/youtube-mensagem` no convite, e o da meditação, o `/youtube-meditacao`. Como o endereço passa pelo site, o número não aparece na descrição, e trocar o número não muda nenhum vídeo. **O guia em PDF continua apontando para o site:** é arquivo distribuído; quem copiou, copiou. A fonte única dos links é o mapa citado acima (o artifact "HH Links de WhatsApp").
+> **O YouTube leva ao WhatsApp pelo endereço dele:** o bloco fixo da descrição de todo vídeo longo traz o `/youtube`; o vídeo da mensagem traz também o `/youtube-mensagem` no convite, o da meditação, o `/youtube-meditacao`, e o da leitura, o `/youtube-leitura` (14/12). Como o endereço passa pelo site, o número não aparece na descrição, e trocar o número não muda nenhum vídeo. **O guia em PDF continua apontando para o site:** é arquivo distribuído; quem copiou, copiou. A fonte única dos links é o mapa citado acima (o artifact "HH Links de WhatsApp").
 
 > **Se um dia o nome de usuário do WhatsApp substituir o número** (`@filipemorgado.wa`, reservado; `00-documentacao/projeto/principal.md`, "Contato"), a troca também é só no `site.config.json`. Antes, conferir se o link por nome de usuário aceita a mensagem pronta: se não aceitar, o sinal de origem se perde, e vale pesar saber a origem contra não expor o número (a origem pode ser perguntada na conversa).
 
