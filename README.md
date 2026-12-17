@@ -92,6 +92,7 @@ vídeo em vez da capa escolhida; por isso a capa própria é o caminho certo). O
   mesmo com o aparelho no modo escuro (`color-scheme: light`).
 - Imagens: foto real para a trajetória no Sobre e foto de corpo inteiro em alta resolução (ver `docs/imagens-a-gerar.md`).
 - Versão de teste com mais respiro, em branch separado (a faixa de palavras já saiu).
+- Depois de 07/01/2027: tirar o `semLive` do `site.config.json`. O aviso de pausa já não aparece depois da volta; é só limpeza, e o código fica para a próxima pausa.
 - Critérios de site (`docs/criterios-site-de-posicionamento-v2.md`): ver com a Mel os pontos que não ficaram claros para ela no site, para virarem critérios; confirmar as autorizações de uso dos três depoimentos.
 
 ## Apresentação em PDF
