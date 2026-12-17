@@ -255,3 +255,9 @@ Aparece sozinho quando a live agendada não cai na quinta às 19h (`liveDeSempre
 | Onde | Antes | Depois | Pedido por |
 |---|---|---|---|
 | WhatsApp, origem `youtube-leitura` (descrição do vídeo da Leitura no YouTube) | (origem nova) | Oi Filipe! Assisti a uma Leitura no YouTube e quero uma para mim :) | Filipe (14/12, escolheu esta entre duas, via a unificação do Ep 13) |
+
+## Aviso de pausa das lives no fim de ano (17/12)
+
+| Onde | Antes | Depois | Pedido por |
+|---|---|---|---|
+| Faixa dourada no alto de todas as páginas, das 20h30 de 17/12 (fim da faixa "Ao vivo" da live do Ep 14) até 10 minutos antes das 19h de 07/01. Só faixa, sem janela | (não existia) | SEM LIVE NO FIM DE ANO · A live volta na quinta, 07/01, às 19h | Filipe (16/12: sem live em 24/12 e 31/12, a live volta na quinta 07/01; 17/12: "Pode publicar", via a unificação do Ep 13). Conferência de texto curto feita: 2 de 2 frases passaram |
