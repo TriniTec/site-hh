@@ -14,7 +14,7 @@ for (const f of (await readdir(pasta)).filter((f) => f.endsWith('.json'))) {
   (grupos[`${pagina}|${aparelho}`] ??= []).push(r);
 }
 
-const nomes = { inicio: 'Início', 'a-jornada': 'A Jornada', sobre: 'Sobre' };
+const nomes = { inicio: 'Início', relaxamento: 'Relaxamento', orientacao: 'Orientação', transformacao: 'Transformação', sobre: 'Sobre' };
 const pct = (v) => (v == null ? '–' : Math.round(v * 100));
 const seg = (a) => (a?.numericValue == null ? '–' : a.id === 'cumulative-layout-shift' ? a.numericValue.toFixed(3) : `${(a.numericValue / 1000).toFixed(1)} s`);
 const linhas = [];
