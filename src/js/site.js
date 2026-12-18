@@ -83,6 +83,17 @@
     setInterval(conferirLive, 15e3);
   }
 
+  // Aviso de pausa das lives (fim de ano): aparece de data-sem-live-de até 10 minutos antes de data-sem-live-ate,
+  // quando entra a faixa "Ao vivo". Datas fixas em site.config.json (semLive), pelo relógio de quem visita.
+  var pausa = document.querySelector('[data-sem-live-de]');
+  if (pausa) {
+    var dePausa = Date.parse(pausa.getAttribute('data-sem-live-de'));
+    var atePausa = Date.parse(pausa.getAttribute('data-sem-live-ate')) - 10 * 60e3;
+    var conferirPausa = function () { var t = Date.now(); pausa.hidden = t < dePausa || t >= atePausa; };
+    conferirPausa();
+    setInterval(conferirPausa, 15e3);
+  }
+
   // Aviso de live fora do dia de sempre: a faixa dourada fica no alto até 10 minutos antes do início, quando entra a
   // faixa "Ao vivo" (as duas nunca aparecem juntas). A janela central abre na primeira visita, uma vez por live em
   // cada aparelho, só nesse mesmo período; fecha no X, no "Entendi", no lembrete, no Esc ou tocando fora.

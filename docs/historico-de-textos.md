@@ -242,3 +242,22 @@ Aparece sozinho quando a live agendada não cai na quinta às 19h (`liveDeSempre
 |---|---|---|---|
 | /ao-vivo/guias, Ep 12, temas | (episódio novo) | Paz, Felicidade, Recomeço, Estagnação | Filipe (temas aprovados, via gerente do pós-live; "Paz" e "Felicidade" são temas novos) |
 | /ao-vivo/guias, Ep 12, resumo | Pelo código (automático). | Mensagem espiritual para hoje: um ponto final que abre um novo começo. A felicidade não é um estado, é a natureza do ser, e está dentro de cada coração. Na leitura ao vivo, a Kelly sentia as pernas presas e o coração pesado por coisas muito antigas. Nos olhos veio a pergunta "O que você não quer ver, enxergar?", e a resposta foi mergulhar para a paz que existe dentro. No fim, uma meditação guiada, com foco no coração. | Filipe (04/12, "Pode ir", via gerente do pós-live) |
+
+## Ep 13 na página dos guias (10/12)
+
+| Onde | Antes | Depois | Pedido por |
+|---|---|---|---|
+| /ao-vivo/guias, Ep 13, temas | (episódio novo) | Felicidade, Desapego, Limites, Autocuidado | Filipe (temas aprovados, via gerente do pós-live) |
+| /ao-vivo/guias, Ep 13, resumo | Pelo código (automático). O resumo escrito espera o pode do Filipe. | Mensagem espiritual para hoje: no fim de um ciclo, deixar a luz entrar. A escuridão que mora em cada um é de onde pode emergir ainda mais luz. Na leitura ao vivo da Tati, o sacro mostrou correntes e pesos que já não servem, e a leitura buscou soltá-los sem remexer no passado; nos olhos, grandes portas e um olhar de amor que também sabe pôr limites. No fim, uma meditação guiada, para ligar a mente ao coração. (campo `resumo`, que prevalece) | Filipe (leu a primeira versão e corrigiu uma frase: o sacro mostrou as correntes, a Tati não as recebeu; "de resto tá ok", via gerente, 10/12) |
+
+## Link /youtube-leitura (14/12)
+
+| Onde | Antes | Depois | Pedido por |
+|---|---|---|---|
+| WhatsApp, origem `youtube-leitura` (descrição do vídeo da Leitura no YouTube) | (origem nova) | Oi Filipe! Assisti a uma Leitura no YouTube e quero uma para mim :) | Filipe (14/12, escolheu esta entre duas, via a unificação do Ep 13) |
+
+## Aviso de pausa das lives no fim de ano (17/12)
+
+| Onde | Antes | Depois | Pedido por |
+|---|---|---|---|
+| Faixa dourada no alto de todas as páginas, das 20h30 de 17/12 (fim da faixa "Ao vivo" da live do Ep 14) até 10 minutos antes das 19h de 07/01. Só faixa, sem janela | (não existia) | SEM LIVE NO FIM DE ANO · A live volta na quinta, 07/01, às 19h | Filipe (16/12: sem live em 24/12 e 31/12, a live volta na quinta 07/01; 17/12: "Pode publicar", via a unificação do Ep 13). Conferência de texto curto feita: 2 de 2 frases passaram |

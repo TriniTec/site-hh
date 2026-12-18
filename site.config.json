@@ -13,6 +13,7 @@
     "textoYoutube": "Oi Filipe! Gostaria de saber mais sobre a Harmonização Humana :)",
     "textoYoutubeMensagem": "Oi Filipe! Assisti a uma Mensagem no YouTube e quero receber uma para mim :)",
     "textoYoutubeMeditacao": "Oi Filipe! Fiz a Meditação Guiada no YouTube e quero saber mais :)",
+    "textoYoutubeLeitura": "Oi Filipe! Assisti a uma Leitura no YouTube e quero uma para mim :)",
     "origens": {
       "site": {
         "texto": "textoGeral",
@@ -110,6 +111,12 @@
         "para": "Conversa de quem fez a Meditação Guiada no YouTube",
         "sinal": "\"Meditação Guiada\""
       },
+      "youtube-leitura": {
+        "texto": "textoYoutubeLeitura",
+        "onde": "YouTube: descrição do vídeo da Leitura de cada live (o vídeo horizontal só dela)",
+        "para": "Pedido de Leitura, de quem assistiu a uma Leitura no YouTube",
+        "sinal": "\"Assisti a uma Leitura\""
+      },
       "live": {
         "texto": "textoLive",
         "onde": "YouTube: chat das lives (o contato que o Filipe deixa no fim da live)",
@@ -148,6 +155,7 @@
     "diaDaSemana": 4,
     "hora": "19:00"
   },
+  "semLive": { "de": "2026-12-17T23:30:00.000Z", "voltaEm": "2027-01-07T22:00:00.000Z" },
   "umamiWebsiteId": "471706c0-02ee-4b80-b339-d50430243247",
   "mensagemPrazo": "Entrega em geral em um ou dois dias úteis.",
   "playlistDepoimentos": "PLC8ZTQBtxNkk",

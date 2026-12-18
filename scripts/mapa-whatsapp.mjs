@@ -29,7 +29,7 @@ const rotulos = {
   'mensagem-tema': 'botão da Mensagem com Tema', acompanhamento: 'cartão do Acompanhamento Espiritual',
   'momento-de-silencio': 'cartão do Momento de Silêncio', 'eleva-ambiente': 'cartão do Eleva Ambiente',
   instagram: 'Instagram', youtube: 'YouTube', 'youtube-mensagem': 'vídeos de mensagem do YouTube',
-  'youtube-meditacao': 'vídeo da meditação do YouTube', live: 'chat das lives', guias: 'página dos guias', maps: 'Google Maps',
+  'youtube-meditacao': 'vídeo da meditação do YouTube', 'youtube-leitura': 'vídeo da leitura do YouTube', live: 'chat das lives', guias: 'página dos guias', maps: 'Google Maps',
 };
 const sinais = origens.map(([o, v]) => `\n      <li><b>${esc(v.sinal)}</b> → ${rotulos[o] || o}</li>`).join('');
 

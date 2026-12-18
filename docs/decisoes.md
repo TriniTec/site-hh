@@ -69,7 +69,7 @@ Meta definida pelo Filipe em 09/12/2026 para os sites de posicionamento.
 
 **Depois de publicar**
 
-- Google Search Console e Bing Webmaster Tools, com o `sitemap.xml` enviado.
+- Google Search Console e Bing Webmaster Tools, com o `sitemap.xml` enviado (em 12/10/2026).
 - Guardar a captura do PageSpeed Insights com as quatro notas.
 - O `leituraenergetica.com.br` redirecionando com 301 (já previsto).
 - Perfil da Empresa no Google (Google Maps): o campo de WhatsApp do perfil leva o link direto, a única exceção à regra dos links ("Links do WhatsApp", abaixo, a linha do `/maps`).
@@ -82,7 +82,7 @@ Meta definida pelo Filipe em 09/12/2026 para os sites de posicionamento.
 
 - **Subdomínio, e não `/whatsapp/` no fim do endereço:** quem vê o link lê "whatsapp" logo no começo e já sabe para onde vai.
 
-> **O YouTube leva ao WhatsApp pelo endereço dele:** o bloco fixo da descrição de todo vídeo longo traz o `/youtube`; o vídeo da mensagem traz também o `/youtube-mensagem` no convite, e o da meditação, o `/youtube-meditacao`. Como o endereço passa pelo site, o número não aparece na descrição, e trocar o número não muda nenhum vídeo. **O guia em PDF continua apontando para o site:** é arquivo distribuído; quem copiou, copiou. A fonte única dos links é o mapa citado acima (o artifact "HH Links de WhatsApp").
+> **O YouTube leva ao WhatsApp pelo endereço dele:** o bloco fixo da descrição de todo vídeo longo traz o `/youtube`; o vídeo da mensagem traz também o `/youtube-mensagem` no convite, o da meditação, o `/youtube-meditacao`, e o da leitura, o `/youtube-leitura` (14/12). Como o endereço passa pelo site, o número não aparece na descrição, e trocar o número não muda nenhum vídeo. **O guia em PDF continua apontando para o site:** é arquivo distribuído; quem copiou, copiou. A fonte única dos links é o mapa citado acima (o artifact "HH Links de WhatsApp").
 
 > **Se um dia o nome de usuário do WhatsApp substituir o número** (`@filipemorgado.wa`, reservado; `00-documentacao/projeto/principal.md`, "Contato"), a troca também é só no `site.config.json`. Antes, conferir se o link por nome de usuário aceita a mensagem pronta: se não aceitar, o sinal de origem se perde, e vale pesar saber a origem contra não expor o número (a origem pode ser perguntada na conversa).
 
@@ -122,7 +122,15 @@ Para quem implementar:
 
 *Nota: os três cards se atualizam sozinhos (seção "As últimas lives", acima). Cada card leva para o vídeo no YouTube, onde a pessoa pode comentar e interagir. Este é o único bloco do site que muda com frequência, e muda sem ninguém mexer.*
 
+### Os avisos das lives: de onde veio cada um
+
+- **O card só da live que já aconteceu:** decisão do Filipe na unificação do Ep 10. O site mostra o que a pessoa pode ver agora.
+- **O aviso de live fora do dia de sempre** nasceu de um pedido do Filipe, em 24/11/2026: "um aviso bem gritante". Na época, as lives de 22/12 e 29/12/2026 estavam marcadas para a terça; em 16/12 ele decidiu que não haveria live nessas semanas, e o aviso ficou para a próxima vez em que a live mudar de dia.
+- **O aviso de pausa das lives** nasceu no fim de ano de 2026 (pedido do Filipe em 17/12): sem live em 24/12 e 31/12, a live volta na quinta 07/01/2027, às 19h. A faixa diz "Sem live no fim de ano · A live volta na quinta, 07/01, às 19h", das 20h30 de 17/12 (o fim da faixa "Ao vivo" da live desse dia) até 10 minutos antes das 19h de 07/01, sem janela: é um aviso, e a janela é para quem chegaria na hora errada por uma mudança de dia. Vai por duas datas fixas em `site.config.json` (`semLive`), e não pelo `data/live-agendada.json`, para ligar e desligar sem depender da ação "Atualizar lives" nem de alguém mexer no site nesses dias.
+
 ## Guias das leituras ao vivo
+
+- **O resumo do episódio** não se prende ao topo da descrição: o Filipe pediu isso na unificação do Ep 10, e a forma do topo mudou na unificação do Ep 12 (`skill-pos-live/referencia/templates.md`, "Três linhas do topo da descrição"), sem a linha da mensagem ser mais a primeira. A conferência do resumo por uma leitura separada, antes de propor, é pedido do Filipe de 10/12 e 12/12/2026.
 
 - **O nome da pessoa lida** aparece como no título do vídeo (o primeiro nome).
 - **Os temas** (os botões do filtro) são o que é central na live: as dores e as questões que a leitura e a mensagem trabalham. O que é central entra, seja a dor, um tema de vida ou o que a leitura traz. Cada botão é uma ideia só: duas ideias viram dois temas, e uma ideia pode ter mais de uma palavra. Quem propõe é a skill de criar (núcleo YouTube, seção 5b), e a lista fica em `harmonizacao-humana/temas-das-leituras-ao-vivo.md`.
@@ -166,6 +174,8 @@ Site estático, construído pelo Claude no modo Claude Code, sem mensalidade. Tr
 | Onde o código mora | **GitHub**, um repositório | Guarda o site e roda a tarefa das lives |
 | Onde o site fica no ar | **Netlify** | Publica sozinho a cada mudança no repositório |
 | A tarefa das lives | **GitHub Actions**, todo dia, às 8h e às 17h | Lê a playlist e, só se algo mudou, atualiza o bloco |
+
+**As versões guardadas no repositório:** o `claude/site-solar` é o começo da versão 1, a versão alfa, fechada em 06/10/2026, o dia em que a versão 1 foi ao ar; o `versao-1.0` é a versão 1 com os ajustes feitos depois, uma cópia exata do que estava no ar em 10/12/2026, quando começou a versão 2.0. A versão 2.0 se constrói num branch separado e só vai para o `main` quando estiver pronta e o Filipe disser que pode (Filipe, 10/12/2026).
 
 **Por que Netlify:** o Filipe já tem vários sites lá e gosta da plataforma. O movimento previsto é baixo: cerca de uma publicação por semana, por causa das lives.
 

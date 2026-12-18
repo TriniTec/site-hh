@@ -224,10 +224,27 @@ export function quandoLive(inicio) {
   const sp = new Date(Date.parse(inicio) - 3 * 3600e3);
   return `${diasDaSemana[sp.getUTCDay()]}, ${String(sp.getUTCDate()).padStart(2, '0')}/${String(sp.getUTCMonth() + 1).padStart(2, '0')}, às ${horaEscrita(sp.getUTCHours(), sp.getUTCMinutes())}`;
 }
+
+// Aviso de pausa das lives (fim de ano de 2026, pedido do Filipe em 17/12: sem live em 24/12 e 31/12, volta na quinta
+// 07/01, às 19h). Vai por datas fixas em site.config.json (semLive), sem depender do data/live-agendada.json nem da
+// ação "Atualizar lives". `de` é o fim da faixa "Ao vivo" da última live antes da pausa (90 minutos depois do início);
+// `voltaEm` é o início da live que volta. O site.js mostra a faixa de `de` até 10 minutos antes de `voltaEm`, quando
+// entra a faixa "Ao vivo" (as duas nunca aparecem juntas), pelo relógio de quem visita. Só faixa, sem janela.
+// Mudou a data da volta: trocar `voltaEm` (e `de`, se for outra pausa). Depois que passa, o bloco pode ser apagado.
+function faixaSemLive(cfg) {
+  const p = cfg.semLive;
+  if (!p?.de || !p.voltaEm) return '';
+  const v = new Date(Date.parse(p.voltaEm) - 3 * 3600e3);
+  const quando = `${naDia(v.getUTCDay())}, ${String(v.getUTCDate()).padStart(2, '0')}/${String(v.getUTCMonth() + 1).padStart(2, '0')}, às ${horaEscrita(v.getUTCHours(), v.getUTCMinutes())}`;
+  return `<div class="faixa-aviso" data-sem-live-de="${esc(p.de)}" data-sem-live-ate="${esc(p.voltaEm)}" hidden>${iconeCalendario}<b>Sem live no fim de ano</b><span>A live volta ${quando}</span></div>`;
+}
+
 export function avisoDiaDaLive(aoVivo, cfg) {
   const sempre = cfg.liveDeSempre;
   const vazio = { faixa: '', janela: '' };
   if (!aoVivo?.inicio || !aoVivo.videoId || !sempre) return vazio;
+  // Durante a pausa não há live fora do dia: o aviso "Mudou o dia" não entra por engano (ex.: uma live de teste agendada).
+  if (cfg.semLive?.voltaEm && Date.parse(aoVivo.inicio) < Date.parse(cfg.semLive.voltaEm)) return vazio;
   const sp = new Date(Date.parse(aoVivo.inicio) - 3 * 3600e3);
   const dia = sp.getUTCDay(), h = sp.getUTCHours(), m = sp.getUTCMinutes();
   const [hs, ms] = sempre.hora.split(':').map(Number);
@@ -258,7 +275,7 @@ export function pagina({ cfg, L, aoVivo, atual, titulo, descricao, caminho, json
   const aviso = avisoDiaDaLive(aoVivo, cfg);
   return `${head({ cfg, titulo, descricao, caminho, jsonld, preload })}
 <body>
-${aviso.faixa}${faixaAoVivo(aoVivo)}
+${aviso.faixa}${faixaSemLive(cfg)}${faixaAoVivo(aoVivo)}
 ${topo({ L, atual })}
 <main id="conteudo">
 ${conteudo}
