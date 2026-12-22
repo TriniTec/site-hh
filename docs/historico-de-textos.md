@@ -261,3 +261,9 @@ Aparece sozinho quando a live agendada não cai na quinta às 19h (`liveDeSempre
 | Onde | Antes | Depois | Pedido por |
 |---|---|---|---|
 | Faixa dourada no alto de todas as páginas, das 20h30 de 17/12 (fim da faixa "Ao vivo" da live do Ep 14) até 10 minutos antes das 19h de 07/01. Só faixa, sem janela | (não existia) | SEM LIVE NO FIM DE ANO · A live volta na quinta, 07/01, às 19h | Filipe (16/12: sem live em 24/12 e 31/12, a live volta na quinta 07/01; 17/12: "Pode publicar", via a unificação do Ep 13). Conferência de texto curto feita: 2 de 2 frases passaram |
+
+## Ep 14 na página dos guias (22/12)
+
+| Onde | Antes | Depois | Pedido por |
+|---|---|---|---|
+| /ao-vivo/guias, Ep 14, temas | (episódio novo) | Medo, Autossabotagem, Escolha, Vidas passadas | Filipe (temas aprovados, via gerente do pós-live; "Autossabotagem" é tema novo) |
