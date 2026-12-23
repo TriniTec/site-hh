@@ -29,6 +29,13 @@
   to = "/a-jornada#mensagem"
   status = 302
 
+# O mesmo para os vídeos das leituras: /transformacao é o endereço da página da Transformação na 2.0. Enquanto ela não
+# existe, leva ao cartão da Sessão individual (a leitura) na página A Jornada. Sai junto com o de cima.
+[[redirects]]
+  from = "/transformacao"
+  to = "/a-jornada#sessao"
+  status = 302
+
 [[redirects]]
   from = "/index.html"
   to = "/"
