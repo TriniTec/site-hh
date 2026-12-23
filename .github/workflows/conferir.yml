@@ -23,7 +23,7 @@ jobs:
         run: |
           base=https://harmonizacaohumana.com.br
           falhou=0
-          for caminho in / /a-jornada /sobre /pagina-que-nao-existe /llms.txt; do
+          for caminho in / /relaxamento /orientacao /transformacao /sobre /pagina-que-nao-existe /llms.txt; do
             corpo=$(curl -sL -H 'Cache-Control: no-cache' "$base$caminho?conferir=$GITHUB_RUN_ID")
             codigo=$(curl -sL -o /dev/null -w '%{http_code}' "$base$caminho")
             novo=$(printf '%s' "$corpo" | grep -oF -- "$NOVO" | wc -l)

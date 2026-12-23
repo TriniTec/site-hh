@@ -1,4 +1,4 @@
-// Pré-visualização local de dist/, com os mesmos endereços do Netlify (/a-jornada → a-jornada.html).
+// Pré-visualização local de dist/, com os mesmos endereços do Netlify (/transformacao → transformacao.html).
 // node scripts/serve.mjs  →  http://localhost:8080
 import { createServer } from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
